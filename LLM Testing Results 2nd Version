@@ -1,0 +1,3670 @@
+{
+    "project": "Salvage Assessment for Openings (Doors + Windows)",
+    "images": [
+        {
+            "image_id": "123240-T.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/123240-T.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13 11",
+                    "name": "Hollow metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Metal doors (general)",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 11 13 11",
+                        "name": "Hollow metal doors",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Service/utility doors (metal)",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double leaf, hollow metal utility door",
+                "status": "minor_wear",
+                "status_description": "Exterior double hollow-metal utility door marked 'GAS METER'. Paint scuffs and surface scratches; hinges and hardware present."
+            },
+            "materials": [
+                {
+                    "name": "Steel (hollow metal door leaf)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Paint (industrial enamel)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Stainless / plated steel hardware (lever, hinges)",
+                    "materials_recognition_value": 75
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "123240-T.jpg"
+                ],
+                "notes": "Hollow-metal leafs look structurally sound; surface paint scuffs and light rust at vertical strip. Hardware (hinges, lever) present and intact."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 85,
+            "explanation": "Identified as a double hollow-metal utility door by full-height metal leafs, exposed welded hinge pockets, and typical commercial lever hardware. 'GAS METER' labeling and heavy-duty hinge pattern indicate commercial hollow-metal construction suitable for reuse if not fire-rated; minor surface corrosion and paint wear reduce resale value.",
+            "vision_salvage_result": {
+                "S_total_0to100": 73.7,
+                "recommendation": "B",
+                "capped_by_gates": true
+            }
+        },
+        {
+            "image_id": "20221013_19_21_36_038_000_2s9Ef9rig0clHSdLO5EwsM2bFO13_F_3264_2448.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221013_19_21_36_038_000_2s9Ef9rig0clHSdLO5EwsM2bFO13_F_3264_2448.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13 11",
+                    "name": "Stile-and-rail / panel wood doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13 11",
+                        "name": "Stile-and-rail / panel wood doors",
+                        "probability": 0.75
+                    },
+                    {
+                        "code": "23-17 13 15 11",
+                        "name": "Flush wood door",
+                        "probability": 0.15
+                    },
+                    {
+                        "code": "23-17 11 23",
+                        "name": "Door hardware (handles, locks) - (classification fallback)",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single hinged, solid or veneered wood panel door (interior)",
+                "status": "moderate_damage",
+                "status_description": "Dark-stained paneled wood door with surface wear and gloss irregularities; appears structurally sound but finish worn and small chips at edges."
+            },
+            "materials": [
+                {
+                    "name": "Solid or veneered hardwood (dark stain)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "Varnish/paint (glossy finish)",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "Metal hardware (concealed hinges, pull)",
+                    "materials_recognition_value": 65
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 40,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20221013_19_21_36_038_000_2s9Ef9rig0clHSdLO5EwsM2bFO13_F_3264_2448.jpg"
+                ],
+                "notes": "Panel profiles and grain visible; finish is worn but no large cracks or missing panels visible. Hardware present (pull/hinges)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 75,
+            "explanation": "Door is a traditional 4/6-panel wood door (stile-and-rail) indicated by raised panel geometry and visible grain. Moderate finish wear makes it a candidate for restoration and reuse rather than scrap.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20221016_15_45_35_128_000_0xAuTsvwUKcqyaWS0XuKtc9sQN52_F_3264_2448.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221016_15_45_35_128_000_0xAuTsvwUKcqyaWS0XuKtc9sQN52_F_3264_2448.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 31",
+                    "name": "Aluminum-framed glazed door / storefront door"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 31",
+                        "name": "Aluminum-framed glazed door / storefront door",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 11 37",
+                        "name": "Glazed entrance/metal door",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Metal doors (general)",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single glazed aluminum frame door (exterior)",
+                "status": "minor_wear",
+                "status_description": "Aluminum frame with glass top lite and solid bottom panel; dirt and light staining at bottom; latch and handle present."
+            },
+            "materials": [
+                {
+                    "name": "Aluminum framing",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Monolithic glass (single pane)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Paint/coil-coated finish",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 25,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20221016_15_45_35_128_000_0xAuTsvwUKcqyaWS0XuKtc9sQN52_F_3264_2448.jpg"
+                ],
+                "notes": "Aluminum frame and glazing intact; evidence of dirt and light staining at lower panel; hardware present but simple."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "White aluminum frame with top lite glazing and lower solid panel indicates an aluminum framed exterior door. These reuse better as assemblies (frame+glass) or for parts; glazing condition appears intact.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20221016_19_39_43_095_000_3DNHiWlbW3TNoTt7y1JTlkaLIOE2_T_4160_3120.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221016_19_39_43_095_000_3DNHiWlbW3TNoTt7y1JTlkaLIOE2_T_4160_3120.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13 11",
+                    "name": "Stile and Rail Wood Doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13 11",
+                        "name": "Stile and Rail Wood Doors",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Flush wood door",
+                        "probability": 0.2
+                    },
+                    {
+                        "code": "23-17 11 23",
+                        "name": "Door hardware (classification fallback)",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single hinged painted panel door (interior)",
+                "status": "moderate_damage",
+                "status_description": "Painted panel door with heavy surface wear, visible dirt in mouldings and hardware; latch and additional surface lock present."
+            },
+            "materials": [
+                {
+                    "name": "Solid or composite wood substrate (painted)",
+                    "materials_recognition_value": 65
+                },
+                {
+                    "name": "Paint (multiple layers)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "Steel hardware (hasp/bolt)",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 45
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 2,
+                "evidence_photos": [
+                    "20221016_19_39_43_095_000_3DNHiWlbW3TNoTt7y1JTlkaLIOE2_T_4160_3120.jpg"
+                ],
+                "notes": "Multiple paint layers and surface grime; hardware present but external bolts/hasps indicate modifications. Restoration would require stripping/repainting and hardware replacement."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Painted panel geometry visible; heavy paint and aftermarket hasp reduce reuse attractiveness. Could be salvaged for parts or refurbished with moderate effort.",
+            "vision_salvage_result": {
+                "S_total_0to100": 48.4,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20221017_18_51_05_755_000_1CGxNnZpkvShdCa5ZDTe8b8nVjQ2_F_4320_5760.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221017_18_51_05_755_000_1CGxNnZpkvShdCa5ZDTe8b8nVjQ2_F_4320_5760.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 15 11",
+                    "name": "Flush wood door"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 15 11",
+                        "name": "Flush wood door",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 13 11",
+                        "name": "Panel wood doors",
+                        "probability": 0.25
+                    },
+                    {
+                        "code": "23-17 11 23",
+                        "name": "Door hardware (classification fallback)",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "narrow interior flush door (painted)",
+                "status": "moderate_damage",
+                "status_description": "Painted narrow interior door with latch and bolt hardware; scuffs and chipped paint on edges; core unknown."
+            },
+            "materials": [
+                {
+                    "name": "Painted wood or composite core (hollow/solid uncertain)",
+                    "materials_recognition_value": 55
+                },
+                {
+                    "name": "Steel latch/bolt hardware",
+                    "materials_recognition_value": 70
+                }
+            ],
+            "salvage": {
+                "basis": "scrap",
+                "materials_salvage_value": 10,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 3,
+                "S3_refurb_effort": 1,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20221017_18_51_05_755_000_1CGxNnZpkvShdCa5ZDTe8b8nVjQ2_F_4320_5760.jpg"
+                ],
+                "notes": "Small narrow door with multiple surface scuffs and added bolts; likely hollow-core or composite and low reuse value."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Thin profile and simple hardware suggest a hollow-core flush interior door; edges are chipped and hardware is inexpensive so salvage for reuse is limited.",
+            "vision_salvage_result": {
+                "S_total_0to100": 47.7,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_191521739_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191521739_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13 11",
+                    "name": "Hollow metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13 11",
+                        "name": "Hollow metal doors",
+                        "probability": 0.8
+                    },
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Metal doors (general)",
+                        "probability": 0.15
+                    },
+                    {
+                        "code": "23-17 11 23",
+                        "name": "Door hardware",
+                        "probability": 0.05
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double hollow metal door (commercial)",
+                "status": "minor_wear",
+                "status_description": "Gray painted double doors with center stiffener and commercial lever; scuffs and some surface dirt but overall intact."
+            },
+            "materials": [
+                {
+                    "name": "Hollow metal (cold-rolled steel)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Paint/coil-coating",
+                    "materials_recognition_value": 75
+                },
+                {
+                    "name": "Steel hardware (lever, hinges)",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250618_191521739_iOS.png"
+                ],
+                "notes": "Commercial hardware and full-height hinges present; surface scratches but door appears plumb and square."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 88,
+            "explanation": "Clear commercial hollow-metal construction (exposed butt hinges, center vertical strip, commercial lever). Good candidate for reuse where non-fire-rated metal doors are acceptable.",
+            "vision_salvage_result": {
+                "S_total_0to100": 77.1,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_191729470_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191729470_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 13 11",
+                        "name": "Aluminum-framed windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Curtain wall / storefront systems",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "fixed commercial window assembly (aluminum-framed, multi-lite with mullions)",
+                "status": "intact",
+                "status_description": "Large fixed commercial aluminum-framed window assembly with multiple vertical and horizontal mullions; glass panes intact and no visible structural damage or missing framing elements."
+            },
+            "materials": [
+                {
+                    "name": "aluminum framing (painted)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "insulated/monolithic glazing (glass)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "paint coating (turquoise/teal finish on frame)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "mullions / metal extrusions",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "brick surround (masonry, not part of window unit)",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "sealant / glazing gaskets (rubber)",
+                    "materials_recognition_value": 40
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 40
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "20250618_191729470_iOS.png"
+                ],
+                "notes": "Frame and glass appear sound with no visible cracks or missing panes (S1=4). All primary components (mullions, glazing) are present (S2=5). Only light cleaning and minor touch-up likely required (S3=4). Surface finish appears intact and relatively clean aside from minor weathering (S4=4)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Identified as a commercial fixed window assembly from the large uninterrupted central glazing plane and vertical/horizontal mullions in a painted extruded metal frame. The teal-colored narrow sightlines and mullion profiles are consistent with aluminum extrusions. Glass reflections and consistent tint suggest insulated glazing units typical for commercial storefronts, though edge details (spacer/bar) are not visible so IGU identification is not certain. No cracked panes, bent frames, or missing hardware are visible; anchors to masonry appear intact. Salvage value judged modest (30%) because aluminum-framed commercial windows can be reused but require careful removal and are usually site-specific; high risk of damage during removal lowers resale potential. Missing/invisible details: thermal-break presence, factory glazing seals, and any concealed anchorage/hardware cannot be confirmed from this photo \u2014 close-up shots of frame cross-section, interior side, anchor points, and glazing edge would be needed to determine thermal break, IGU spacer type, and removeability.",
+            "vision_salvage_result": {
+                "S_total_0to100": 84.2,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_191951950_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191951950_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Windows",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Window frames / framing units",
+                        "probability": 0.2
+                    },
+                    {
+                        "code": "23-17 13 25",
+                        "name": "Window hardware and accessories",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single-hung / sash sliding (aluminum-frame, double-pane with screen) - likely single-hung",
+                "status": "minor_wear",
+                "status_description": "Two vertically-oriented sash windows with intact glazing and lower sash screens present; exterior frames and glass show dirt streaking and light surface wear but no visible broken panes or major structural damage."
+            },
+            "materials": [
+                {
+                    "name": "aluminum exterior frame (painted/finished)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "insulated glazing (double-pane glass)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "screen mesh (fiberglass or aluminum mesh)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "external caulking/sealant (around frame)",
+                    "materials_recognition_value": 40
+                },
+                {
+                    "name": "masonry surround (brick) - not part of operable sash but visible",
+                    "materials_recognition_value": 95
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 40
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250618_191951950_iOS.png"
+                ],
+                "notes": "Glass and frames are intact with no visible cracks (S1=4). Both lower screens and sash hardware features (tilt/latch slots) are present though some small components are not fully visible (S2=4). Visible issues are primarily dirt/streaks and light exterior wear requiring cleaning and minor touch-up (S3=4; S4=3)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 85,
+            "explanation": "Inference: These are paired vertical sash windows (appear to be single-hung style) because each unit shows a larger fixed/upper lite and a lower operable sash with screen; the meeting rail, tilt-latch style slots, and lower screen pocket are visible. The frame has visible fasteners and a slim profile consistent with metal (aluminum) rather than thick welded vinyl; corners and narrow sightlines support aluminum. The glass shows uniform reflection consistent with insulated (double) glazing. Screens are clearly present on the lower sashes. Salvage valuation: windows are intact but show exterior dirt and some localized staining on the surrounding brick, so careful removal may allow reuse but market demand and weatherstrip/seal integrity (not verifiable from photo) reduce resale value \u2014 estimated reuse value ~30% with moderate confidence. If seals are intact the value would be higher; if seals are failed (not visible), value would drop toward scrap. Needed additional evidence: close-up photos of frame corner details, interior sash meeting rail, labels/stickers (manufacturer/energy rating), and close inspection of IGU edge for seal failure (fogging) to confirm glazing seal condition and exact frame material.",
+            "vision_salvage_result": {
+                "S_total_0to100": 74.7,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_192218922_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192218922_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13 13",
+                    "name": "Aluminum-framed windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13 13",
+                        "name": "Aluminum-framed windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Window units",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Fixed windows",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "fixed ribbon glazing, aluminum-framed, tinted/reflective glass",
+                "status": "minor_wear",
+                "status_description": "Continuous fixed aluminum-framed glazing with intact panes; surface dirt/streaking on glass and water staining on the surrounding concrete soffit above. No obvious broken glass or missing framing components visible from this view."
+            },
+            "materials": [
+                {
+                    "name": "Glass (tinted/reflective, likely insulated unit)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Aluminum framing (anodized or painted)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Sealant/gasket (rubber/EPDM or silicone, not clearly visible)",
+                    "materials_recognition_value": 30
+                },
+                {
+                    "name": "Cast-in-place or precast concrete surrounding",
+                    "materials_recognition_value": 90
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250618_192218922_iOS.png"
+                ],
+                "notes": "Glass appears intact with visible streaking and dirt; frames present and continuous. Expected refurbishing limited to cleaning and possible reseal of gaskets\u2014no fractured glass or missing mullions observed."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Inference based on visible continuous horizontal ribbon of fixed glazing divided by narrow vertical mullions typical of commercial aluminum-framed windows. The frames have narrow sightlines and uniform metal finish consistent with aluminum; glass is dark/tinted (reflective appearance). No operable hardware (locks, cranks, sash rails) is visible, so the units are assessed as fixed. Surface staining and vertical streaking indicate weathering/runoff and dirt accumulation, not structural glazing failure; seals/gaskets are not clearly visible from the photo (hence lower recognition confidence). Salvage value is low-to-moderate (20%) because removal and transport of large fixed IGUs is labor-intensive and reuse requires intact seals and careful handling; as-is these are more valuable for material recycling (aluminum, glass) unless a full unit can be removed intact for reuse. Grouping confidence is high because the photo shows a continuous facade zone likely repeated across the building.",
+            "vision_salvage_result": {
+                "S_total_0to100": 77.1,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_192240417_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192240417_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 21",
+                    "name": "Glazed Doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 21",
+                        "name": "Glazed Doors",
+                        "probability": 0.85
+                    },
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Metal Doors",
+                        "probability": 0.1
+                    },
+                    {
+                        "code": "23-17 11 23 11",
+                        "name": "Swinging All Glass Doors",
+                        "probability": 0.05
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double leaf aluminum glazed doors",
+                "status": "minor_wear",
+                "status_description": "Pair of operable lower sashes with fixed upper sashes; frames show weathering; screens visible."
+            },
+            "materials": [
+                {
+                    "name": "Aluminum frame",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Glass (single glazing likely)",
+                    "materials_recognition_value": 75
+                },
+                {
+                    "name": "Window screen (fiberglass/metal mesh)",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 25,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 2,
+                "evidence_photos": [
+                    "20250618_192240417_iOS.png"
+                ],
+                "notes": "Operable lower sashes and screens present; frames weathered but intact. Reuse possible if sash operation is sound."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 75,
+            "explanation": "Two-over-two configuration with operable lower sashes indicates typical aluminum residential/commercial sash windows. Screens and hardware present increase reuse value.",
+            "vision_salvage_result": {
+                "S_total_0to100": 58.9,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_192259761_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192259761_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13",
+                    "name": "Flush wood door"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 15 13",
+                        "name": "Flush wood door",
+                        "probability": 0.85
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Hollow metal door",
+                        "probability": 0.1
+                    },
+                    {
+                        "code": "other",
+                        "name": "other/unknown",
+                        "probability": 0.05
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double-leaf, wood-veneered interior door pair with narrow vision lites and louvers",
+                "status": "moderate_damage",
+                "status_description": "Commercial double doors with wood veneer faces; scuffs and wear concentrated at meeting stile and push areas, visible holes along astragal/center stile and wear at kickplates. Vision lites intact but hardware shows surface wear; usable for reuse with moderate refurbishment."
+            },
+            "materials": [
+                {
+                    "name": "wood veneer (oak-like grain)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "metal hardware (push plate, knob/lockset, kickplates)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "glazing (clear vision lite, likely annealed or tempered)",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "door frame (painted metal/steel)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "louver vents (painted metal or rigid plastic)",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "core type (unknown \u2014 solid core / hollow core not visually confirmed)",
+                    "materials_recognition_value": 30
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 40,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250618_192259761_iOS.png"
+                ],
+                "notes": "Doors are structurally intact with intact glazing but show moderate surface wear (scuffs, worn center stile, holes) and all primary hardware elements visible (push plate, lockset, kickplates). Refurbishment would be moderate (edge/astragal repair, cleaning, possible reglazing if required)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Inference based on visible features: pair of interior doors with matching wood-grain veneer, narrow vertical vision lites in each leaf, institutional kickplates and push plate/lockset indicate commercial interior doors. Grain pattern and color suggest oak veneer rather than solid sawn wood; uniform thin grain and factory-installed louvers/kickplates imply factory door (likely veneered over a core). Hardware (stainless or aluminum push/kick plates and cylindrical lock) is clearly visible and in reusable condition. Damage evidence (scuffs, worn finish, holes along meeting stile) reduces immediate reuse value; salvage basis set to 'mixed' because hardware likely reusable (resale) while door faces or cores may be scrap or lower-value reuse without refurbishment. If core rating (fire) is required, label 'unknown' \u2014 rating plates not visible in photos. Additional photos needed: hinge side, top/bottom edges, door edge label (rating plate), close-up of louver and glass edge to confirm materials and core type.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_192308888_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192308888_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13 11",
+                    "name": "Interior solid wood door"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13 11",
+                        "name": "Interior solid wood door",
+                        "probability": 0.55
+                    },
+                    {
+                        "code": "23-17 11 13 15",
+                        "name": "Interior hollow/veneer wood door",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Louvered door / Door with mechanical louvers",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single hinged, flush wood veneer door with narrow vertical vision lite and lower louver",
+                "status": "minor_wear",
+                "status_description": "Commercial interior classroom door; wood veneer face with small vertical glazed lite and integrated louver at the bottom. Surface scuffs and light wear around kick area and near hardware; hardware and glazing appear intact."
+            },
+            "materials": [
+                {
+                    "name": "Wood veneer (likely oak or similar)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Metal (stainless or painted steel) kickplate, push/lock plate, door knob/lever and frame",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Glass (single-pane vision lite)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Louver (integrated metal or wood grille)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "Core (unknown \u2014 possibly solid-core or fire-rated composite)",
+                    "materials_recognition_value": 30
+                },
+                {
+                    "name": "Paint/clear finish on frame and trim",
+                    "materials_recognition_value": 75
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 40,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "20250618_192308888_iOS.png"
+                ],
+                "notes": "Door face veneer and hardware appear intact with only cosmetic scuffs at bottom; glazing is unbroken. Louver and kickplate show light wear but are attached; overall would need cleaning and minor touch-up."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Visual cues: grain pattern indicates a wood-veneered flush door (common oak-like veneer). Narrow vertical vision lite with single glazing and a cylindrical lock/lever and a long metal push/lock plate are visible; a lower louver and metal kickplate are present. The door is installed in a painted metal frame. No evidence of shattered glass, heavy rot, or extensive corrosion. Core type (solid vs hollow or fire-rated) cannot be determined visually from the photo (no label visible), so candidate OmniClass codes include both solid and hollow wood door options. Salvage value (40%) is based on likely reusability of veneer door and hardware for reuse/resale in institutional settings, tempered by uncertain core/fire-rating and institutional wear; confidence moderate (50%).",
+            "vision_salvage_result": {
+                "S_total_0to100": 80.0,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_192325792_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192325792_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13 11",
+                    "name": "Hollow metal door (single flush)"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13 11",
+                        "name": "Hollow metal door",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 11 13 15",
+                        "name": "Steel door / metal-faced door",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 11 15 25",
+                        "name": "Metal door frames / frames and trim (commercial)",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single-leaf flush hollow-metal hinged door (solid core not visible), institutional/commercial",
+                "status": "minor_wear",
+                "status_description": "Single flush metal door with factory-painted finish; surface scuffs and small scratches visible, hardware present and appears functional. No visible major dents, broken glazing (none present), or structural distortion."
+            },
+            "materials": [
+                {
+                    "name": "Painted hollow metal door skin (steel)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Painted metal frame (steel)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Cylindrical lockset / knob (metal, likely plated steel or brass)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Kick plate (stainless or aluminum metal)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Surface-mounted door stop / floor hardware (metal)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "Paint finish (industrial gray)",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250618_192325792_iOS.png"
+                ],
+                "notes": "Door is straight and square in the frame with visible scuffs and paint wear but no major corrosion or splits (S1=4). Hardware (knob + lock) and kick plate are present (S2=4). Moderate refurb effort expected (cleaning, repaint, lock servicing) (S3=3). Surface marks and scuffs visible but finish largely intact (S4=3)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 85,
+            "explanation": "Visual cues: one single leaf, flush-faced door with smooth painted metal surface and integrated metal frame indicates a hollow-metal commercial door. The presence of a cylindrical knob and deadbolt/lock above, a full-width metal kick plate at the bottom, and a painted steel frame support classification as a metal door assembly. No glazing or transom is present. Scuffs, minor paint loss, and small scratches are visible but no obvious buckling, severe rust, or missing core hardware. Salvage value is limited because hollow-metal doors are heavy and often reused within institutional contexts but have low retail value; reuse likelihood moderate if locks meet requirements or are replaced. Materials recognition confidence is high for metal components; interior core (insulation) cannot be determined from the photo so is left unspecified. If more precise OmniClass coding is required (e.g., fire-rated door, acoustic core), inspection of labels/stamps on edge or hinge side is necessary.",
+            "vision_salvage_result": {
+                "S_total_0to100": 72.9,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_192502981_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192502981_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13 15",
+                    "name": "Hollow metal door"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13 15",
+                        "name": "Hollow metal door (likely fire-rated)",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 11 13 11",
+                        "name": "Metal-framed doors / institutional doors",
+                        "probability": 0.2
+                    },
+                    {
+                        "code": "23-17 11 13 19",
+                        "name": "Glazed doors / wired-glass doors",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double-leaf, single-act, hinged hollow-metal doors with wired-glass vision panels (fire-door assembly)",
+                "status": "minor_wear",
+                "status_description": "Pair of institutional hollow-metal doors with wired safety glazing and functioning surface-mounted closers; visible surface scratches and small paint scuffs but no broken glazing or missing core hardware."
+            },
+            "materials": [
+                {
+                    "name": "Hollow steel door leaf (factory painted)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Wired safety glass (glazing inset in metal frame)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Surface-mounted door closers (steel/painted metal)",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Stainless steel kick plates",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Metal lever/pull hardware (likely aluminum or stainless)",
+                    "materials_recognition_value": 75
+                },
+                {
+                    "name": "Paint finish (industrial grey)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Hinges (steel)",
+                    "materials_recognition_value": 90
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 25,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "20250618_192502981_iOS.png"
+                ],
+                "notes": "Doors are structurally intact with functioning closers, hinges and glazing present (S1=4,S2=5). Visible scuffs and light scratches but no heavy corrosion or broken glass, so minor refurbishment and surface cleaning expected (S3=4,S4=4)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 90,
+            "explanation": "Visual cues: twin single-leaf hinges, surface-mounted closers, recessed wired glass panes and a 'FIRE DOOR' sign visible through glazing indicate an institutional hollow-metal fire door assembly. Metal kick plates, metal pull handles, and steel hinges/closers are visible and consistent with painted steel construction. Wired glass pattern visible indicates safety/fire-rated glazing. Condition shows surface scratches and small paint wear but intact glazing and hardware. Salvage value estimated low-to-moderate (25%) because fire-rated assemblies have regulatory/certification constraints that limit straightforward resale/reuse; materials (steel, stainless kick plates, hardware, wired glass) have scrap or component reuse value. Confidence scores reflect clear visual identification of materials and hardware but uncertainty about fire-rating label/certification beyond the visible sign.",
+            "vision_salvage_result": {
+                "S_total_0to100": 84.2,
+                "recommendation": "C",
+                "capped_by_gates": true
+            }
+        },
+        {
+            "image_id": "20240827_211643001_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20240827_211643001_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13",
+                    "name": "Wood doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Wood doors",
+                        "probability": 0.75
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.1
+                    },
+                    {
+                        "code": "23-17 11 31",
+                        "name": "Door assemblies (other)",
+                        "probability": 0.05
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double flush wood veneer doors (active left leaf, inactive right leaf); likely hollow-core interior",
+                "status": "moderate_damage",
+                "status_description": "Pair of interior flush wood-veneer doors with a commercial lever set; surface has multiple scratches and scuffs but the leaves and hardware appear intact. No visible fire-rating label or edge seals; likely non-rated interior doors."
+            },
+            "materials": [
+                {
+                    "name": "plywood veneer face (light birch/ply appearance)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "hollow core (composite/particle core likely)",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "solid wood jamb/trim (painted/stained)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "stainless or plated steel commercial lever lockset",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "clear varnish / thin stain finish",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20240827_211643001_iOS.png"
+                ],
+                "notes": "Surface shows extensive scratches/scuffs (reduces aesthetic resale); hardware (lever) present and appears serviceable. Door leaves are complete but show moderate wear; moderate refurbishing (sanding/refinish, minor edge repair) expected."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Visual cues: continuous wood-grain veneer pattern and plywood-like knots indicate a plywood-faced flush door; narrow seam at meeting stile and only one active lever indicate a paired (double) interior door with inactive leaf. The lever hardware is commercial stainless/plated steel (visible shape and finish). No fire-rating label nor intumescent seals are visible at the edge, so it was inferred to be a non-fire-rated interior door. Surface scratches, gouges and worn finish reduce resale value; hardware is the highest-value salvage item. Hollow-core inference based on thinness, lack of heavy stile/rail profile and common use in similar interiors (recognition confidence moderate).",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_193128368_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_193128368_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Windows (general)",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 13 13 11",
+                        "name": "Window units - wood or composite",
+                        "probability": 0.2
+                    },
+                    {
+                        "code": "23-17 13 13 15",
+                        "name": "Window units - aluminum or metal",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "multi-panel fixed with at least one operable casement (left-lower); divided-lite muntin grid",
+                "status": "intact",
+                "status_description": "Exterior appearance intact with no visible cracked glass, major frame damage, or missing panes; operable hinge hardware visible on left lower sash indicating at least one casement. Blinds present behind glazing."
+            },
+            "materials": [
+                {
+                    "name": "Insulated glazing (double-pane) glass",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Painted frame (likely vinyl or aluminum-clad wood)",
+                    "materials_recognition_value": 55
+                },
+                {
+                    "name": "Metal hardware (hinges, fasteners)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "Internal or applied muntins (grid)",
+                    "materials_recognition_value": 75
+                },
+                {
+                    "name": "Interior blinds (fabric/metal slats) - not salvageable as window product",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "20250618_193128368_iOS.png"
+                ],
+                "notes": "Window assembly appears structurally sound with intact glazing and complete muntins/hardware visible (hinges). Finish is painted and clean with only typical weathering; moderate care required for removal and reconditioning."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Large three-column window assembly with repeated 3x2 grid in each vertical section. Visible left-lower hinge hardware indicates at least one operable casement; remaining panels appear fixed. Glass shows reflections and no visible cracks; muntins are present (likely applied or between-glass). Frame is painted white \u2014 sightlines and extrusion profiles suggest vinyl or aluminum-clad wood rather than exposed raw wood; certainty moderate because close-up of frame cross-section and interior meeting rails is not available. Salvage value low-to-moderate (20%) because these are large multi-panel units likely set into masonry opening and removal would risk damage; reusable if carefully removed by specialists, otherwise components (glass, hardware) recoverable as scrap/reuse. To increase confidence, close-up photos of frame edge (reveal), jamb/fastener type, glass edge (spacer), and interior side showing sash meeting rails would be needed.",
+            "vision_salvage_result": {
+                "S_total_0to100": 80.0,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250618_193149786_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_193149786_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.5
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 29",
+                        "name": "Other specialty steel/metal windows",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "historic multi-light tall arched window (wood frame with muntins / possibly steel muntins)",
+                "status": "moderate_damage",
+                "status_description": "Large arched multi-pane window with peeling paint, surface rust on muntins and corrosion at lower sill; glazing mostly present but frame shows weathering and paint loss."
+            },
+            "materials": [
+                {
+                    "name": "Glass (single pane or wired/obscured)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Wood frame (painted, peeling)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Metal muntins / fasteners (rust visible)",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "Paint (old, flaking)",
+                    "materials_recognition_value": 75
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 10,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 3,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 2,
+                "evidence_photos": [
+                    "20250618_193149786_iOS.png"
+                ],
+                "notes": "Peeling paint and rust on muntins indicate repainting, possible selective wood repair and metal refurbishment; glazing intact but sash condition is poor."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Arched, multi-light configuration and thick painted members indicate an older wood/steel composite window. Visible peeling paint and rust suggest historic paint (possible lead) and metal corrosion. Because of the condition (paint loss, rust, localized decay) the unit has low reuse value except as a restoration candidate; salvage value mainly for parts or historic re-use.",
+            "vision_salvage_result": {
+                "S_total_0to100": 44.2,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_193851873_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_193851873_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Windows (general)"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Windows (general)",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 13 13",
+                        "name": "Fixed windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Curtain wall / large storefront glazing",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "fixed multi-lite / storefront-style window assembly (aluminum-framed)",
+                "status": "minor_wear",
+                "status_description": "Large fixed multi-pane glazing unit with continuous metal mullions; panes intact but show heavy surface streaking/film and general soiling. No visible operable hardware; frame appears intact with cosmetic wear only."
+            },
+            "materials": [
+                {
+                    "name": "Glass (insulating glazing unit or monolithic glass)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Aluminum frame, painted/finished",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Brick masonry surround",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Sealant / glazing gasket (silicone/rubber, at joints)",
+                    "materials_recognition_value": 45
+                },
+                {
+                    "name": "Paint/finish on metal frame (brown)",
+                    "materials_recognition_value": 70
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250619_193851873_iOS.png"
+                ],
+                "notes": "Glass and frames are intact (no visible cracks) but show widespread surface film and streaking; all mullions and glazing appear present. Refurbishment likely limited to cleaning and reseal in places, not full rebuild."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Identified as a window because the element is glazed (multiple glass lites) with continuous vertical and horizontal mullions and no visible hinges, handles, or sashes for operation \u2014 typical of fixed storefront/clerestory assemblies. The narrow profile and painted brown finish indicate an aluminum frame; the glazing shows streaking/condensation patterns consistent with exterior exposure and likely IGU or sealed units, though IGU cannot be confirmed without edge detail. Brick surround and continuous integration into masonry indicate units are field-installed and would be heavy and costly to remove whole, which reduces reuse value; salvaging for scrap metal and recycled glass is more likely. Materials recognition values reflect visual certainty: glass, aluminum and brick are visually obvious; sealant and exact glazing construction (tempered/laminated/IGU) are less certain. Salvage value (20%) is based on being intact but heavily integrated into masonry, expected removal difficulty, and likelihood of needing reglazing or frame refurbishment for reuse.",
+            "vision_salvage_result": {
+                "S_total_0to100": 77.1,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_193912221_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_193912221_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 15",
+                    "name": "Metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.8
+                    },
+                    {
+                        "code": "23-17 11 19",
+                        "name": "Hollow metal door (fire-rated)",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single-leaf flush metal service door (painted), butt hinges visible, no visible latch",
+                "status": "intact",
+                "status_description": "Flush steel service door set in brick with three butt hinges; painted surface with minor scuffs and graffiti; hardware (lock/latch) not visible from this view."
+            },
+            "materials": [
+                {
+                    "name": "Steel door slab (painted)",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Steel butt hinges",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Paint finish",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 3,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "20250619_193912221_iOS.png"
+                ],
+                "notes": "Door slab and hinges intact although latch hardware not seen; bottom edges not heavily corroded visible from photo."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Flush planar surface, butt hinges, and painted finish identify this as a standard steel service door. No visible closers or panic hardware; salvage value limited by customized opening size, paint, and likely missing lockset.",
+            "vision_salvage_result": {
+                "S_total_0to100": 74.0,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_194036261_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_194036261_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 15",
+                    "name": "Metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.85
+                    },
+                    {
+                        "code": "23-17 11 19",
+                        "name": "Hollow metal door (possibly fire-rated)",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single-leaf metal exterior door with narrow vision lite and lever hardware",
+                "status": "minor_wear",
+                "status_description": "Painted metal door with welded/attached sill and exterior lever; lightweight commercial grade, appears functional with light surface marks."
+            },
+            "materials": [
+                {
+                    "name": "Steel door slab (painted)",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Glass lite (tempered likely)",
+                    "materials_recognition_value": 75
+                },
+                {
+                    "name": "Metal lever hardware",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 65
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "20250619_194036261_iOS.png"
+                ],
+                "notes": "Door and hardware present and appear serviceable; minor repaint likely recommended."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 75,
+            "explanation": "Narrow vision lite and lever indicate a commercial metal door; hardware present and door appears undamaged aside from superficial finish marks, supporting modest reuse value.",
+            "vision_salvage_result": {
+                "S_total_0to100": 82.4,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_194345563_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_194345563_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 15",
+                    "name": "Metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.8
+                    },
+                    {
+                        "code": "23-17 11 19",
+                        "name": "Hollow metal door",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single-leaf exterior metal door (painted light grey) with visible hinge and evidence of bottom corrosion",
+                "status": "moderate_damage",
+                "status_description": "Surface staining and bottom rust/corrosion visible; door hardware (locks) absent or removed; lower threshold shows rust staining."
+            },
+            "materials": [
+                {
+                    "name": "Galvanized/painted steel slab",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Steel hinges (corrosion at bottom)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Paint finish",
+                    "materials_recognition_value": 75
+                }
+            ],
+            "salvage": {
+                "basis": "scrap",
+                "materials_salvage_value": 10,
+                "materials_salvage_value_confidence": 75
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 2,
+                "evidence_photos": [
+                    "20250619_194345563_iOS.png"
+                ],
+                "notes": "Rust at bottom and overall staining reduce reusability; likely salvage for scrap or parts only."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Visible rust at bottom, missing lock hardware and widespread smudging indicate limited reuse potential; metal can be recycled but refurbishment to merchantable condition would be significant.",
+            "vision_salvage_result": {
+                "S_total_0to100": 48.4,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_195000368_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_195000368_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 15",
+                    "name": "Aluminum windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.3
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double-hung or tilt sash with lower hopper/awning screen (residential style), metal frame",
+                "status": "minor_wear",
+                "status_description": "Upper fixed sashes with lower awning/hopper style screen; frame shows surface wear and oxidized finish but no broken glass observed."
+            },
+            "materials": [
+                {
+                    "name": "Glass",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Aluminum frame (painted/oxidized)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Screen mesh",
+                    "materials_recognition_value": 70
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 25,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250619_195000368_iOS.png"
+                ],
+                "notes": "Sashes and screen present; moderate cleaning and minor hardware adjustment expected."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Visible screen and lower hopper sash hardware indicate a residential operable sash window. The extruded frame profiles and uniform finish point to aluminum. Condition is serviceable.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_195401661_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_195401661_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 15",
+                    "name": "Metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.85
+                    },
+                    {
+                        "code": "23-17 11 49",
+                        "name": "Door hardware (significant)",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single-leaf metal exterior door with lever/lockset; sill and threshold visible",
+                "status": "minor_wear",
+                "status_description": "Painted metal service door with lever handle and working hinges; surface grime and minor scuffs present."
+            },
+            "materials": [
+                {
+                    "name": "Steel door slab",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Metal lever handle and lock hardware",
+                    "materials_recognition_value": 85
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 65
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250619_195401661_iOS.png"
+                ],
+                "notes": "Hardware present and appear functional; cleaning and repaint likely all that is required."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 75,
+            "explanation": "Door shows standard commercial design with lever lockset; condition suggests modest reuse potential with limited refurbishment.",
+            "vision_salvage_result": {
+                "S_total_0to100": 77.1,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_201547230_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201547230_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.75
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.25
+                    }
+                ]
+            },
+            "opening": {
+                "type": "double-hung or casement old-style wood window with screen (lower venting sash)",
+                "status": "minor_wear",
+                "status_description": "Painted wood sash with hardware visible at lower corners; paint is worn but sash appears intact with screen in lower opening."
+            },
+            "materials": [
+                {
+                    "name": "Glass",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Wood frame (painted)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Screen mesh",
+                    "materials_recognition_value": 70
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 65
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "20250619_201547230_iOS.png"
+                ],
+                "notes": "Paint wear visible; sash hardware present and screen intact, enabling moderate reconditioning."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 65,
+            "explanation": "Wood members, traditional muntin patterns and corner hardware indicate older wood sash. Peeling paint suggests potential lead paint risk on older frames; salvage as restoration pieces or stripped and refinished.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_201606175_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201606175_iOS.png",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.8
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "paired vertical wood sash windows with decorative upper lights, painted",
+                "status": "moderate_damage",
+                "status_description": "Upper decorative muntins intact but paint is heavily checked and peeling along trim; glazing present but frames will need stripping and repair."
+            },
+            "materials": [
+                {
+                    "name": "Glass (single pane likely)",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Wood frame and trim (painted, peeling)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Paint (peeling)",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 25,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 2,
+                "evidence_photos": [
+                    "20250619_201606175_iOS.png"
+                ],
+                "notes": "Peeling paint and weathering require paint removal and wood repair; glazing and decorative muntins present."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Historic wood sash with decorative upper panes; visible surface degradation and peeling paint reduce immediate reuse value and may indicate regulated (lead) paint on older substrates.",
+            "vision_salvage_result": {
+                "S_total_0to100": 48.4,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "20250619_201649827_iOS.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201649827_iOS.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13",
+                    "name": "Wood doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Wood doors",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.3
+                    }
+                ]
+            },
+            "opening": {
+                "type": "painted, paneled wood exterior door with mortise-style pull hardware",
+                "status": "minor_wear",
+                "status_description": "Solid-looking paneled wood door painted green; original hardware present and patinated, paint mostly intact with light scuffs."
+            },
+            "materials": [
+                {
+                    "name": "Solid wood door slab",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Brass/bronze pull/plates (patinated)",
+                    "materials_recognition_value": 65
+                },
+                {
+                    "name": "Paint finish",
+                    "materials_recognition_value": 85
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 50,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "20250619_201649827_iOS.png"
+                ],
+                "notes": "Solid-paneled wood door with original hardware; cleaning, refinishing and lock servicing expected to restore value."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Panel profile and wood grain under worn paint indicate a solid wood door. Original mortise-style hardware increases reuse value; door appears structurally sound and appropriate for salvage and reuse after refinishing.",
+            "vision_salvage_result": {
+                "S_total_0to100": 82.4,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "How-To-Build-A-Bench-From-An-Old-Door.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/How-To-Build-A-Bench-From-An-Old-Door.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13",
+                    "name": "Wood doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Wood doors",
+                        "probability": 0.85
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "solid panelled old wood door (candidate for furniture/bench reuse)",
+                "status": "moderate_damage",
+                "status_description": "Old wood door with surface wear, paint/finish stripping visible and missing hardware; solid core panel construction evident."
+            },
+            "materials": [
+                {
+                    "name": "Solid wood (likely old-growth hardwood)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Old mortise hardware removed / present remnants",
+                    "materials_recognition_value": 50
+                },
+                {
+                    "name": "Finish/paint remnants",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 70,
+                "materials_salvage_value_confidence": 80
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 2,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "How-To-Build-A-Bench-From-An-Old-Door.jpg"
+                ],
+                "notes": "Solid wood panels with visible wear \u2014 good candidate for furniture or reclaimed door reuse after sanding and refinishing."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 85,
+            "explanation": "Door is clearly a solid wood, multi-panel slab with historic construction; wear and removed hardware indicate it is commonly salvaged for furniture or reclaimed wood. Suspect regulated hazard (old paint) flagged because finish is flaking and it appears old.",
+            "vision_salvage_result": {
+                "S_total_0to100": 55.8,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "IMG-20240509-WA0122.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/IMG-20240509-WA0122.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 17",
+                    "name": "Fire doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 17",
+                        "name": "Fire doors",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.3
+                    }
+                ]
+            },
+            "opening": {
+                "type": "paired interior fire-rated doors with vision lites and door closers",
+                "status": "intact",
+                "status_description": "Double leaf interior doors with overhead closers, narrow vision lites and institutional hardware; look functional and complete."
+            },
+            "materials": [
+                {
+                    "name": "Painted hollow metal door leaves",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Commercial door closers and panic hardware",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Tempered glass vision lites",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 45,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "IMG-20240509-WA0122.jpg"
+                ],
+                "notes": "Closers and hardware present and appear serviceable; doors appear plumb and intact."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": true
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Overhead closers, vision lites and institutional hardware indicate fire-rated hollow-metal doors. Safety-critical: these are rated assemblies \u2014 removal requires documentation and replacement considerations; presence of closers and lites makes them potentially reusable if labels and ratings can be verified.",
+            "vision_salvage_result": {
+                "S_total_0to100": 82.4,
+                "recommendation": "C",
+                "capped_by_gates": true
+            }
+        },
+        {
+            "image_id": "IMG_4386.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/IMG_4386.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13",
+                    "name": "Wood doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Wood doors",
+                        "probability": 0.8
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "panel wood exterior door with glazed upper section (painted green)",
+                "status": "minor_wear",
+                "status_description": "Painted wood paneled door with glass lites and an older mortise-style pull; paint has minor wear but the door is structurally sound."
+            },
+            "materials": [
+                {
+                    "name": "Solid wood slab",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Glass lites",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Mortise/entry hardware (aged brass)",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 55,
+                "materials_salvage_value_confidence": 75
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "IMG_4386.jpg"
+                ],
+                "notes": "Solid construction with original hardware present; refinishing will add value for resale/reuse."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Classic paneled wood door with glazed upper window and patinated hardware\u2014good candidate for salvage and reuse; flagged for possible old paint (regulated) because of age and paint wear.",
+            "vision_salvage_result": {
+                "S_total_0to100": 82.4,
+                "recommendation": "C",
+                "capped_by_gates": true
+            }
+        },
+        {
+            "image_id": "Metal%20door.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/Metal%20door.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 15",
+                    "name": "Metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.9
+                    },
+                    {
+                        "code": "23-17 11 19",
+                        "name": "Hollow metal door",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "pair of metal security/service doors (exterior), metal threshold",
+                "status": "moderate_damage",
+                "status_description": "Double metal doors with visible dirt and wear; threshold shows corrosion at edges and bottom corners."
+            },
+            "materials": [
+                {
+                    "name": "Steel door leaves",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Aluminum/steel astragal and threshold",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Powder coat / paint finish",
+                    "materials_recognition_value": 75
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 2,
+                "evidence_photos": [
+                    "Metal door.jpg"
+                ],
+                "notes": "Doors intact but dirty and with bottom corner corrosion; hardware and thresholds may be salvageable."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Pair of metal exterior doors with central mullion/astragal and visible threshold; typical commercial security/service doors. Condition supports limited reuse or part salvage; metal recycling is likely option.",
+            "vision_salvage_result": {
+                "S_total_0to100": 58.9,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "PXL_20240924_1622253411.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/PXL_20240924_1622253411.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 15",
+                    "name": "Metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Metal doors",
+                        "probability": 0.75
+                    },
+                    {
+                        "code": "23-17 11 31",
+                        "name": "Specialty/security doors (heavy hardware)",
+                        "probability": 0.25
+                    }
+                ]
+            },
+            "opening": {
+                "type": "pair of heavy metal security doors with multiple bolts and counterweight/chain hardware",
+                "status": "moderate_damage",
+                "status_description": "Heavy double doors with many surface-mounted security fittings, chain/counterweight mechanisms and painted finish; appear serviceable but aged."
+            },
+            "materials": [
+                {
+                    "name": "Heavily-built steel doors",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Surface-mounted security hardware (bolts, chains)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Paint/coating",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 25,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "PXL_20240924_1622253411.jpg"
+                ],
+                "notes": "Structural hardware present and robust; refurbishment to reuse would require verification of security/labelling and mechanical servicing."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": true
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Multiple surface-mounted security fittings and counterweight hardware indicate specialty security doors. These are safety-critical because of their security function; removal or reuse requires careful documentation and possibly recertification.",
+            "vision_salvage_result": {
+                "S_total_0to100": 68.4,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "Smoky-bronze-patinated-entrance-door.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/Smoky-bronze-patinated-entrance-door.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 00",
+                    "name": "Doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 00",
+                        "name": "Doors",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Metal doors",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 11 49",
+                        "name": "Exterior entrance doors",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single hinged, full-height metal-faced decorative entrance door",
+                "status": "intact",
+                "status_description": "Solid metal-faced single-leaf entrance door with vertical pull; visually intact with cosmetic patinated/finished surface; hardware present."
+            },
+            "materials": [
+                {
+                    "name": "metal skin (patinated/bronze-toned finish)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "metal frame (painted/ powder-coated)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "insulating core (likely solid or foam core \u2014 unknown exact type)",
+                    "materials_recognition_value": 40
+                },
+                {
+                    "name": "door handle/pull - stainless or painted steel",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 60,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "Smoky-bronze-patinated-entrance-door.jpg"
+                ],
+                "notes": "Door appears structurally sound with all hardware present; finish shows patina but no evident corrosion or dents. Moderate work (cleaning/refinish, check seals) would be needed for resale."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Visual cues: single-leaf hinged configuration (visible hinges on frame edge), large vertical pull, continuous metal-faced surface with decorative recessed lines \u2014 indicates a modern metal-clad decorative exterior door. High visual confidence on metal materials from surface texture and edge details; core not visible so core type estimated low confidence. Salvage value based on intact hardware, full-height condition and likely custom finish (reusable but specialized).",
+            "vision_salvage_result": {
+                "S_total_0to100": 82.4,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "aged-wooden-windows-free-photo.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/aged-wooden-windows-free-photo.jpg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 00",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 00",
+                        "name": "Windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Sash windows / casement",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "pair of traditional wood-framed multi-pane fixed or double-hung sash windows (two adjacent units)",
+                "status": "moderate_damage",
+                "status_description": "Older wood sash windows with peeling paint and weathered frames; glazing present but likely single-pane; frames show wear and minor gaps."
+            },
+            "materials": [
+                {
+                    "name": "solid timber frame (painted, species unknown)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "single-pane glass (clear)",
+                    "materials_recognition_value": 75
+                },
+                {
+                    "name": "paint (likely lead-based if historic \u2014 unknown)",
+                    "materials_recognition_value": 50
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 25,
+                "materials_salvage_value_confidence": 45
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 2,
+                "evidence_photos": [
+                    "aged-wooden-windows-free-photo.jpg"
+                ],
+                "notes": "Visible peeling paint, weathered wood and intact panes. Frames may require repair or partial replacement and repainting; glazing looks present but likely single-pane (lower energy value)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Inference based on multi-pane muntins, wood grain and peeling painted finish indicating historic timber sash. Paint failure suggests likely need for stripping and possible lead-paint precautions (hence suspected_regulated_hazard). Reuse potential moderate for restoration projects but extensive surface and possible rot reduce salvage value.",
+            "vision_salvage_result": {
+                "S_total_0to100": 48.4,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "daa9723d2811c1b03d235d5f190ef5b5.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/daa9723d2811c1b03d235d5f190ef5b5.jpg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 00",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 00",
+                        "name": "Windows",
+                        "probability": 0.55
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.35
+                    },
+                    {
+                        "code": "23-17 13 23",
+                        "name": "Historic sash windows",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single wood-framed 4-lite window (fixed sash)",
+                "status": "severe_damage",
+                "status_description": "Exterior wood frame with heavy paint peeling and rot at sill; glazing present but frame deterioration at sill indicates water damage and local structural failure."
+            },
+            "materials": [
+                {
+                    "name": "solid wood frame (severe surface degradation)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "single-pane glass",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "paint (flaking)",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "scrap",
+                "materials_salvage_value": 10,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 1,
+                "S2_completeness": 3,
+                "S3_refurb_effort": 1,
+                "S4_surface_contamination": 1,
+                "evidence_photos": [
+                    "daa9723d2811c1b03d235d5f190ef5b5.jpg"
+                ],
+                "notes": "Heavy peeling paint and visible rot at sill indicate poor condition; glazing remains but frame integrity compromised. Significant repair or replacement needed; likely only salvageable for parts or scrap lumber."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": true
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Close-up shows delaminated/peeled paint and rotted sill wood \u2014 visual evidence of moisture damage. Because substrate is degraded, intact glass offers little reuse value and the frame will require major repair; flaking paint raises regulated-hazard concern (possible lead).",
+            "vision_salvage_result": {
+                "S_total_0to100": 28.4,
+                "recommendation": "E",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "door0000002.png",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/door0000002.png",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 00",
+                    "name": "Doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 00",
+                        "name": "Doors",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 11 15",
+                        "name": "Interior doors (hollow-core)",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 11 23",
+                        "name": "Flush panel doors",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "single interior flush door (likely hollow-core)",
+                "status": "minor_wear",
+                "status_description": "Painted flush interior door with standard lever hardware; no visible structural damage, minor scuffs from use."
+            },
+            "materials": [
+                {
+                    "name": "painted hollow-core door leaf (composite/engineered core)",
+                    "materials_recognition_value": 75
+                },
+                {
+                    "name": "wood or MDF frame/molding (painted)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "lever handle - stainless/steel",
+                    "materials_recognition_value": 80
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "door0000002.png"
+                ],
+                "notes": "Door looks intact with hardware present and only cosmetic scuffs; minimal work (cleaning/paint touch-up) required for reuse."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Flat painted surface and visible hollow-core-like construction typical of commercial interior flush doors. Hardware present and no visible major damage supports moderate reuse value; hollow-core doors have lower resale value than solid wood.",
+            "vision_salvage_result": {
+                "S_total_0to100": 84.2,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "image_1661521765956_2_right.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661521765956_2_right.jpeg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Fixed windows / picture windows (candidate)",
+                        "probability": 0.25
+                    },
+                    {
+                        "code": "23-17 13 29",
+                        "name": "Specialty windows / skylights (candidate)",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "fixed divided-light window with arched head (decorative/transom or skylight style)",
+                "status": "minor_wear",
+                "status_description": "Large fixed divided-light window with arched top; glazing and muntins appear intact though glass is dirty and trim has light surface wear. No obvious broken panes or major frame damage visible."
+            },
+            "materials": [
+                {
+                    "name": "clear glass (divided lights)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "painted wood sash and trim",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "metal fasteners / hardware (hinges/locks or sash fasteners)",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "glazing putty / sealant",
+                    "materials_recognition_value": 50
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 60,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "image_1661521765956_2_right.jpeg"
+                ],
+                "notes": "Glass and muntin grid are intact (S1=4). All muntins and trim are present (S2=4). Visible issues appear limited to cleaning, paint touch-up and minor reglazing if needed (S3=4). There is moderate surface dirt and some haze on the glass (S4=3)."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Identified as a window because of the light entry, muntin grid and glazed panes; the arched head and fixed appearance (no visible meeting rails or operable hardware) indicate a decorative fixed divided-light assembly or skylight. The painted trim and muntins appear to be wood due to profile and painted finish; small dark metal fasteners are visible at the jamb which suggests metal hardware. Salvage value estimated as 'mixed' reuse/resale because the assembly is intact and stylistic (valuable if reglazed/refinished) but would require cleaning, paint touch-up and possible reglazing. Confidence lowered by inability to see jamb interior, glazing thickness, or tags/labels indicating rated glazing. Additional photos needed to confirm: close-up of jamb/frame back, cross-section of muntin (true divided vs muntin applied), edge detail of glass to see sealing, and any manufacturer labels.",
+            "vision_salvage_result": {
+                "S_total_0to100": 74.7,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "image_1661525621187_1_left.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661525621187_1_left.jpeg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 00",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 00",
+                        "name": "Windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Skylights / fixed roof windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "fixed skylight or roof window (multi-light with muntins)",
+                "status": "minor_wear",
+                "status_description": "Interior view of a skylight with multiple small panes or divided lights; glazing present and frame appears painted; some dirt/grime on glazing."
+            },
+            "materials": [
+                {
+                    "name": "painted wood or timber frame",
+                    "materials_recognition_value": 65
+                },
+                {
+                    "name": "glazing (likely single-pane or older insulated units \u2014 uncertain)",
+                    "materials_recognition_value": 50
+                },
+                {
+                    "name": "muntins/grids (wood or metal)",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "image_1661525621187_1_left.jpeg"
+                ],
+                "notes": "Glazing intact but shows dirt and potential old glazing putty; frame appears serviceable. Skylights are often custom-sized so reuse value is limited but possible."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 55,
+            "explanation": "Angled interior photo shows roof/window lights with muntins and a painted frame consistent with a skylight or fixed roof window. Custom geometry and integration reduce salvage potential; glazing type not certain from photo so value/confidence moderated.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "image_1661529696132_2_right.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661529696132_2_right.jpeg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 00",
+                    "name": "Windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 00",
+                        "name": "Windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.25
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Sash / double-hung windows",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "interior transom / multi-lite wooden sash (fixed transom above an interior opening)",
+                "status": "minor_wear",
+                "status_description": "Interior multi-lite glazed transom with wooden surround; glazing intact but trim shows age and would benefit from repainting."
+            },
+            "materials": [
+                {
+                    "name": "solid wood frame and sash (painted)",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "clear glass panes (multiple small panes)",
+                    "materials_recognition_value": 85
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 35,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "image_1661529696132_2_right.jpeg"
+                ],
+                "notes": "Interior transom is intact and complete; paint is aged but repairable. Good candidate for salvage for architectural reuse."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Rectangular multi-lite glazing above interior opening indicates a transom or interior fixed sash. Wood construction and intact glazing visible; moderate reuse potential for restoration or repurposing.",
+            "vision_salvage_result": {
+                "S_total_0to100": 68.4,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "image_1661522681013_1_left.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661522681013_1_left.jpeg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.25
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Vinyl windows",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "fixed multi-light / interior transom-style window (divided lite)",
+                "status": "minor_wear",
+                "status_description": "Multi-light fixed window with intact panes and painted wood frame; minor tape on a pane and light scuffs on trim."
+            },
+            "materials": [
+                {
+                    "name": "Painted wood frame (likely softwood or pine)",
+                    "materials_recognition_value": 70
+                },
+                {
+                    "name": "Glazing (single-pane glass with muntins)",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Caulk/putty at beads",
+                    "materials_recognition_value": 40
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 40,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "image_1661522681013_1_left.jpeg"
+                ],
+                "notes": "Intact glass and muntins; frame shows cosmetic wear and tape only \u2014 mostly cleanable and minor touch-up required."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Identified as a fixed multi-light wood window from visible muntins, painted wood trim, and single glazing. No visible labels; salvage value based on intact panes and generally sound trim but typical reuse requires re-paint/refinish.",
+            "vision_salvage_result": {
+                "S_total_0to100": 80.0,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "image_1661530077113_2_right.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530077113_2_right.jpeg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 21",
+                    "name": "Vinyl windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Vinyl windows",
+                        "probability": 0.5
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "skylight / ceiling slider (single-slider sash)",
+                "status": "minor_wear",
+                "status_description": "Ceiling/roof-level sliding window/skylight with intact glass; small paint chips on the jamb; sash appears operable."
+            },
+            "materials": [
+                {
+                    "name": "Vinyl or painted wood frame (uncertain)",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "Insulating glass (double-pane likely)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Metal hardware (tracks/fasteners)",
+                    "materials_recognition_value": 50
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 35,
+                "materials_salvage_value_confidence": 45
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "image_1661530077113_2_right.jpeg"
+                ],
+                "notes": "Glass appears intact; jamb shows localized paint loss and small holes that would need minor repair."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Framing profile and finish look like a modern slider/skylight (vinyl or painted wood). Salvage limited by site-specific fit, likely reusable if careful removal; glazing appears intact.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "image_1661530224307_1_left.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530224307_1_left.jpeg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13",
+                    "name": "Wood doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Wood doors",
+                        "probability": 0.55
+                    },
+                    {
+                        "code": "23-17 11 31",
+                        "name": "Flush doors (solid/hollow core)",
+                        "probability": 0.25
+                    },
+                    {
+                        "code": "23-17 11 37",
+                        "name": "Panel doors",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "interior 6-panel paneled door (hollow-core with veneer)",
+                "status": "severe_damage",
+                "status_description": "Door has large surface/core damage (veneer peeled and core exposed); knob and latch present but door is structurally compromised for reuse as-is."
+            },
+            "materials": [
+                {
+                    "name": "Painted veneer over engineered/hollow core",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Solid wood stiles/rails (likely minimal)",
+                    "materials_recognition_value": 40
+                },
+                {
+                    "name": "Metal knob/lockset",
+                    "materials_recognition_value": 95
+                }
+            ],
+            "salvage": {
+                "basis": "scrap",
+                "materials_salvage_value": 10,
+                "materials_salvage_value_confidence": 80
+            },
+            "vision_salvage": {
+                "S1_condition": 1,
+                "S2_completeness": 2,
+                "S3_refurb_effort": 1,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "image_1661530224307_1_left.jpeg"
+                ],
+                "notes": "Large core breach and veneer loss make the door unsuitable for simple reuse; hardware may be the only salvageable items."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 80,
+            "explanation": "Appearance (panel profile, thin veneer peeled revealing hollow core) indicates an interior hollow-core paneled door. Damage is severe; salvage limited to hardware or scrap wood.",
+            "vision_salvage_result": {
+                "S_total_0to100": 34.8,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "image_1661530429517_2_right.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530429517_2_right.jpeg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 21",
+                    "name": "Vinyl windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Vinyl windows",
+                        "probability": 0.5
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.2
+                    }
+                ]
+            },
+            "opening": {
+                "type": "ceiling/roof-level sliding window / skylight (single-slider)",
+                "status": "minor_wear",
+                "status_description": "Sash and glazing appear intact; finish shows light wear and small paint scuffs on trim."
+            },
+            "materials": [
+                {
+                    "name": "Vinyl or painted wood jamb",
+                    "materials_recognition_value": 60
+                },
+                {
+                    "name": "Double-pane glass",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Metal fasteners/tracks",
+                    "materials_recognition_value": 50
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 45
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "image_1661530429517_2_right.jpeg"
+                ],
+                "notes": "Intact glazing and operable track; minor trim touch-up likely."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Typical modern skylight/slider details (visible track hardware, white jamb) indicate a vinyl/modern window assembly; intact glazing supports limited reuse if removed carefully.",
+            "vision_salvage_result": {
+                "S_total_0to100": 78.2,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "istockphoto-486672993-612x612.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/istockphoto-486672993-612x612.jpg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.6
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.25
+                    },
+                    {
+                        "code": "23-17 13 23",
+                        "name": "Other window types",
+                        "probability": 0.15
+                    }
+                ]
+            },
+            "opening": {
+                "type": "multi-light French-style window / door assembly (exterior)",
+                "status": "minor_wear",
+                "status_description": "Large exterior multi-lite assembly with muntins and curtains; paint shows light wear along meeting rails but glazing intact."
+            },
+            "materials": [
+                {
+                    "name": "Painted wood frame",
+                    "materials_recognition_value": 80
+                },
+                {
+                    "name": "Single panes in divided-lite configuration",
+                    "materials_recognition_value": 95
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 50,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 3,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 3,
+                "evidence_photos": [
+                    "istockphoto-486672993-612x612.jpg"
+                ],
+                "notes": "Assembly appears complete with intact glass; paint is worn in places and would require stripping or repainting before reuse."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Divided-lite French style indicates wood construction and potential architectural value; reuse feasible if carefully removed and refinished.",
+            "vision_salvage_result": {
+                "S_total_0to100": 64.2,
+                "recommendation": "C",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "photo-1509573563917-a778dc0a5477.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/photo-1509573563917-a778dc0a5477.jpg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.8
+                    },
+                    {
+                        "code": "23-17 13 23",
+                        "name": "Other window types",
+                        "probability": 0.1
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "wood single/double-hung sash with muntins (exterior)",
+                "status": "moderate_damage",
+                "status_description": "Exterior wood sash with heavy paint peeling and weathering; timber and sill show rot/paint loss in places."
+            },
+            "materials": [
+                {
+                    "name": "Solid wood frame (exterior-grade, heavily weathered)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Glazing (single-pane)",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Old paint (flaking)",
+                    "materials_recognition_value": 85
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 10,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 1,
+                "evidence_photos": [
+                    "photo-1509573563917-a778dc0a5477.jpg"
+                ],
+                "notes": "Heavy paint flaking and exposed wood indicate significant restoration required; glazing appears present."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 65,
+            "explanation": "Visible heavy peeling paint and decayed sill are consistent with older exterior wood windows; likely high restoration cost and possible regulated paint (lead) \u2014 reduces salvage viability.",
+            "vision_salvage_result": {
+                "S_total_0to100": 43.1,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "steel-fire-doors.jpeg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/steel-fire-doors.jpeg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 19",
+                    "name": "Hollow metal doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 19",
+                        "name": "Hollow metal doors",
+                        "probability": 0.85
+                    },
+                    {
+                        "code": "23-17 11 45",
+                        "name": "Specialty doors (fire-rated)",
+                        "probability": 0.1
+                    },
+                    {
+                        "code": "23-17 11 31",
+                        "name": "Flush doors",
+                        "probability": 0.05
+                    }
+                ]
+            },
+            "opening": {
+                "type": "hollow metal fire door with vision lite and closer",
+                "status": "intact",
+                "status_description": "Steel fire door appears intact with closer, handle and small vision lite. Label not visible in photo\u2014certification unknown."
+            },
+            "materials": [
+                {
+                    "name": "Steel door leaf",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Glass vision lite (safety/fire glazing)",
+                    "materials_recognition_value": 85
+                },
+                {
+                    "name": "Stainless steel hardware (closer, handle)",
+                    "materials_recognition_value": 95
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 60,
+                "materials_salvage_value_confidence": 70
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 5,
+                "evidence_photos": [
+                    "steel-fire-doors.jpeg"
+                ],
+                "notes": "Door appears straight and complete with hardware; requires label verification for safe reuse as a fire door."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": true
+            },
+            "grouping_confidence_level": 75,
+            "explanation": "Visual characteristics (steel surface, closer, and small vision panel) match a hollow metal fire door. High reuse value if original fire-rating label is intact and codes are complied with; because fire-rating is a safety-critical attribute, label verification is required prior to reuse.",
+            "vision_salvage_result": {
+                "S_total_0to100": 87.7,
+                "recommendation": "C",
+                "capped_by_gates": true
+            }
+        },
+        {
+            "image_id": "stone-wall-1932117_640.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/stone-wall-1932117_640.jpg",
+            "opening_kind": "unknown",
+            "omniclass": {
+                "primary": {
+                    "code": "unknown",
+                    "name": "unknown"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "23-17 13 23",
+                        "name": "Other window types",
+                        "probability": 0.3
+                    },
+                    {
+                        "code": "other",
+                        "name": "other",
+                        "probability": 0.4
+                    }
+                ]
+            },
+            "opening": {
+                "type": "unknown",
+                "status": "unknown",
+                "status_description": "Image shows a stone/wood wall; a small window may be present but not clearly visible in this photo."
+            },
+            "materials": [
+                {
+                    "name": "unknown",
+                    "materials_recognition_value": 0
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 0,
+                "materials_salvage_value_confidence": 0
+            },
+            "vision_salvage": {
+                "S1_condition": 0,
+                "S2_completeness": 0,
+                "S3_refurb_effort": 0,
+                "S4_surface_contamination": 0,
+                "evidence_photos": [
+                    "stone-wall-1932117_640.jpg"
+                ],
+                "notes": "Photo does not clearly show an opening; closer/detail photos required."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 10,
+            "explanation": "Photo insufficient to identify an opening. Need a higher-resolution, centered image of any opening (full frame, jamb details, glazing/hardware) to classify and value.",
+            "vision_salvage_result": {
+                "S_total_0to100": 0.0,
+                "recommendation": "E",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "window-3689218_1280.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-3689218_1280.jpg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.8
+                    },
+                    {
+                        "code": "23-17 13 23",
+                        "name": "Other window types",
+                        "probability": 0.1
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "multi-light wood sash with exterior shutters",
+                "status": "moderate_damage",
+                "status_description": "Exterior wood window with muntins; paint is peeling and some wood decay visible at sill areas."
+            },
+            "materials": [
+                {
+                    "name": "Solid wood frame",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Single-pane glass",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Metal hardware (shutter hinges)",
+                    "materials_recognition_value": 60
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 20,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 1,
+                "evidence_photos": [
+                    "window-3689218_1280.jpg"
+                ],
+                "notes": "Heavy paint failure and weathering indicate the window would need stripping, wood repair and repainting; glazing panes appear present."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 70,
+            "explanation": "Classic exterior wood sash with muntins and shutter hardware; visible paint failure and wood weathering reduce reuse value and may indicate regulated old paint.",
+            "vision_salvage_result": {
+                "S_total_0to100": 43.1,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "window-4768819_960_720.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-4768819_960_720.jpg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 27",
+                    "name": "Casement windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 27",
+                        "name": "Casement windows",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 13 21",
+                        "name": "Vinyl windows",
+                        "probability": 0.2
+                    },
+                    {
+                        "code": "23-17 13 15",
+                        "name": "Aluminum windows",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "narrow casement window (hinged outward)",
+                "status": "intact",
+                "status_description": "Small narrow casement in brick wall, hinge visible and sash opens outward; frame appears modern and in good condition."
+            },
+            "materials": [
+                {
+                    "name": "PVC/vinyl or painted metal frame",
+                    "materials_recognition_value": 65
+                },
+                {
+                    "name": "Glass pane",
+                    "materials_recognition_value": 95
+                },
+                {
+                    "name": "Hinge hardware (metal)",
+                    "materials_recognition_value": 90
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 30,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 3,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "window-4768819_960_720.jpg"
+                ],
+                "notes": "Hinges and frame appear serviceable; small unit that can be removed whole with moderate care."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 65,
+            "explanation": "Visible hinge arrangement and sash geometry indicate a casement; frame looks modern (vinyl/metal) so reuse is likely but needs confirmation of glazing seal.",
+            "vision_salvage_result": {
+                "S_total_0to100": 78.2,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "window-7924525_640.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-7924525_640.jpg",
+            "opening_kind": "window",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 13 13",
+                    "name": "Wood windows"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 13 13",
+                        "name": "Wood windows",
+                        "probability": 0.75
+                    },
+                    {
+                        "code": "23-17 13 23",
+                        "name": "Other window types",
+                        "probability": 0.15
+                    },
+                    {
+                        "code": "other",
+                        "name": "other",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "wood double-hung or fixed sash with exterior shutters (rustic)",
+                "status": "moderate_damage",
+                "status_description": "Rustic wood window with heavy exterior weathering and peeling paint on frame and shutters; glazing present but frames need repair."
+            },
+            "materials": [
+                {
+                    "name": "Weathered solid wood frame and shutters",
+                    "materials_recognition_value": 90
+                },
+                {
+                    "name": "Glazing (single-pane)",
+                    "materials_recognition_value": 90
+                }
+            ],
+            "salvage": {
+                "basis": "mixed",
+                "materials_salvage_value": 15,
+                "materials_salvage_value_confidence": 60
+            },
+            "vision_salvage": {
+                "S1_condition": 2,
+                "S2_completeness": 4,
+                "S3_refurb_effort": 2,
+                "S4_surface_contamination": 1,
+                "evidence_photos": [
+                    "window-7924525_640.jpg"
+                ],
+                "notes": "Heavy exterior weathering and peeling paint; shutters might be of interest for decorative salvage but require stripping and repair."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": true,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 65,
+            "explanation": "Rustic details and peeled paint indicate old wood construction; salvage limited by decay and likely regulated coatings.",
+            "vision_salvage_result": {
+                "S_total_0to100": 43.1,
+                "recommendation": "D",
+                "capped_by_gates": false
+            }
+        },
+        {
+            "image_id": "wood-louvre-door.jpg",
+            "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/wood-louvre-door.jpg",
+            "opening_kind": "door",
+            "omniclass": {
+                "primary": {
+                    "code": "23-17 11 13",
+                    "name": "Wood doors"
+                },
+                "candidates": [
+                    {
+                        "code": "23-17 11 13",
+                        "name": "Wood doors",
+                        "probability": 0.7
+                    },
+                    {
+                        "code": "23-17 11 31",
+                        "name": "Flush doors",
+                        "probability": 0.2
+                    },
+                    {
+                        "code": "23-17 11 37",
+                        "name": "Panel doors",
+                        "probability": 0.1
+                    }
+                ]
+            },
+            "opening": {
+                "type": "louvered wood door (interior)",
+                "status": "minor_wear",
+                "status_description": "Louvered door with stained/finished wood surface; hardware present and door appears serviceable."
+            },
+            "materials": [
+                {
+                    "name": "Stained solid or veneered wood",
+                    "materials_recognition_value": 65
+                },
+                {
+                    "name": "Metal lever handle",
+                    "materials_recognition_value": 95
+                }
+            ],
+            "salvage": {
+                "basis": "reuse",
+                "materials_salvage_value": 40,
+                "materials_salvage_value_confidence": 50
+            },
+            "vision_salvage": {
+                "S1_condition": 4,
+                "S2_completeness": 5,
+                "S3_refurb_effort": 4,
+                "S4_surface_contamination": 4,
+                "evidence_photos": [
+                    "wood-louvre-door.jpg"
+                ],
+                "notes": "Door looks intact with applied finish and complete hardware; requires cleaning and minor touch-up."
+            },
+            "vision_gates": {
+                "suspected_regulated_hazard": false,
+                "safety_critical_issue_present": false
+            },
+            "grouping_confidence_level": 60,
+            "explanation": "Louver profile and finish indicate a wooden interior louvered door; condition and complete hardware make it a good candidate for reuse after light refurbishment.",
+            "vision_salvage_result": {
+                "S_total_0to100": 84.2,
+                "recommendation": "B",
+                "capped_by_gates": false
+            }
+        }
+    ]
+}

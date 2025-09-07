@@ -1,0 +1,1555 @@
+{
+  "project": "Salvage Assessment for Openings (Doors + Windows)",
+  "images": [
+    {
+      "image_id": "123240-T.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/123240-T.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "double leaf, hollow metal utility door",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "resale",
+        "materials_salvage_value": "80"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20221013_19_21_36_038_000_2s9Ef9rig0clHSdLO5EwsM2bFO13_F_3264_2448.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221013_19_21_36_038_000_2s9Ef9rig0clHSdLO5EwsM2bFO13_F_3264_2448.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "Stile and rail wood doors",
+        "status": "moderate_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "resale",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "20221016_15_45_35_128_000_0xAuTsvwUKcqyaWS0XuKtc9sQN52_F_3264_2448.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221016_15_45_35_128_000_0xAuTsvwUKcqyaWS0XuKtc9sQN52_F_3264_2448.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 21",
+          "name": "Glazed Doors"
+        }
+      },
+      "opening": {
+        "type": "single glazed aluminum frame door (exterior)",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "65"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "20221016_19_39_43_095_000_3DNHiWlbW3TNoTt7y1JTlkaLIOE2_T_4160_3120.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221016_19_39_43_095_000_3DNHiWlbW3TNoTt7y1JTlkaLIOE2_T_4160_3120.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "single hinged painted panel door (interior)",
+        "status": "moderate_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "30"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "20221017_18_51_05_755_000_1CGxNnZpkvShdCa5ZDTe8b8nVjQ2_F_4320_5760.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221017_18_51_05_755_000_1CGxNnZpkvShdCa5ZDTe8b8nVjQ2_F_4320_5760.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush wood doorss"
+        }
+      },
+      "opening": {
+        "type": "Flush wood doorss",
+        "status": "moderate_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "20"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "3",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "20250618_191521739_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191521739_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "double Hollow metal doors (commercial)",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "90"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250618_191729470_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191729470_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal fixed windows"
+        }
+      },
+      "opening": {
+        "type": "Metal fixed windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "85"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250618_191951950_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191951950_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 15",
+          "name": "Metal Single Hung Windows"
+        }
+      },
+      "opening": {
+        "type": "Metal Single Hung Windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "20250618_192218922_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192218922_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal fixed windows"
+        }
+      },
+      "opening": {
+        "type": "Metal fixed windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "20250618_192240417_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192240417_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 21",
+          "name": "Glazed Doors"
+        }
+      },
+      "opening": {
+        "type": "Glazed Doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250618_192259761_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192259761_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush wood doorss"
+        }
+      },
+      "opening": {
+        "type": "Flush wood doorss",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "60"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "20250618_192308888_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192308888_iOS.png",
+      "opening_kind": "",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush wood doorss"
+        }
+      },
+      "opening": {
+        "type": "Flush wood doorss",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "20250618_192325792_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192325792_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "75"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250618_192502981_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192502981_iOS.png",
+      "opening_kind": "",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "80"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20240827_211643001_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20240827_211643001_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush wood doors"
+        }
+      },
+      "opening": {
+        "type": "Flush wood doors",
+        "status": "moderate_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "30"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "3",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "20250618_193128368_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_193128368_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 17",
+          "name": "Metal double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Metal double hung windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "85"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250618_193149786_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_193149786_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 11",
+          "name": "Wood fixed windows"
+        }
+      },
+      "opening": {
+        "type": "Wood fixed windows",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "20"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "3",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "20250619_193851873_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_193851873_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 11",
+          "name": "Wood fixed windows"
+        }
+      },
+      "opening": {
+        "type": "Wood fixed windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "",
+        "materials_salvage_value": ""
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250619_193912221_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_193912221_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250619_194036261_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_194036261_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "85"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "5"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "A"
+    },
+    {
+      "image_id": "20250619_194345563_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_194345563_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "moderate_damag"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "30"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "20250619_195000368_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_195000368_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 21",
+          "name": "Metal awning windows"
+        }
+      },
+      "opening": {
+        "type": "Metal awning windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "75"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250619_195401661_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_195401661_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "moderate_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "65"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "20250619_201547230_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201547230_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Wood double hung windows",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "20"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "3",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "20250619_201606175_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201606175_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "Stile and rail wood doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "20250619_201649827_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201649827_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Wood double hung windows",
+        "status": "moderate_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "40"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "How-To-Build-A-Bench-From-An-Old-Door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/How-To-Build-A-Bench-From-An-Old-Door.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "Stile and rail wood doors",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "20"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "1",
+        "S2_completeness": "2",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "true"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "IMG-20240509-WA0122.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/IMG-20240509-WA0122.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "85"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "5",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "A"
+    },
+    {
+      "image_id": "IMG_4386.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/IMG_4386.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "Stile and rail wood doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "Metal%20door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/Metal%20door.jpg",
+      "opening_kind": "",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "intact"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "90"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "5",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "5"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "A"
+    },
+    {
+      "image_id": "PXL_20240924_1622253411.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/PXL_20240924_1622253411.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "",
+          "name": ""
+        }
+      },
+      "opening": {
+        "type": "Controlled Environment Doors",
+        "status": "moderate_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "50"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "Smoky-bronze-patinated-entrance-door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/Smoky-bronze-patinated-entrance-door.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 15",
+          "name": "Steel doors"
+        }
+      },
+      "opening": {
+        "type": "Steel doors",
+        "status": "intact"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "90"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "5",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "5",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "A"
+    },
+    {
+      "image_id": "aged-wooden-windows-free-photo.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/aged-wooden-windows-free-photo.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Wood double hung windows",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "20"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "3",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "daa9723d2811c1b03d235d5f190ef5b5.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/daa9723d2811c1b03d235d5f190ef5b5.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 11",
+          "name": "Wood fixed windows"
+        }
+      },
+      "opening": {
+        "type": "Wood fixed windows",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "10"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "2",
+        "S3_refurb_effort": "1",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "door0000002.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/door0000002.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush wood doors"
+        }
+      },
+      "opening": {
+        "type": "Flush wood doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "75"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "5"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "A"
+    },
+    {
+      "image_id": "image_1661521765956_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661521765956_2_right.jpeg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 11",
+          "name": "Wood fixed windows"
+        }
+      },
+      "opening": {
+        "type": "Wood fixed windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "image_1661522681013_1_left.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661522681013_1_left.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 25",
+          "name": "Sliding wood doors"
+        }
+      },
+      "opening": {
+        "type": "Sliding wood doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "80"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "image_1661525621187_1_left.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661525621187_1_left.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "Stile and rail wood doors",
+        "status": "moderate_damag"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "60"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "4",
+        "S3_refurb_effort": "3",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "C"
+    },
+    {
+      "image_id": "image_1661529696132_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661529696132_2_right.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "Stile and rail wood doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "75"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "image_1661530077113_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530077113_2_right.jpeg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 17",
+          "name": "Metal double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Metal double hung windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "80"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "image_1661530224307_1_left.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530224307_1_left.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and rail wood doors"
+        }
+      },
+      "opening": {
+        "type": "Stile and rail wood doors",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "10"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "1",
+        "S2_completeness": "1",
+        "S3_refurb_effort": "1",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "true"
+      },
+      "final_recommendation_gold": "E"
+    },
+    {
+      "image_id": "image_1661530429517_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530429517_2_right.jpeg",
+      "opening_kind": "",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 17",
+          "name": "Metal double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Metal double hung windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "75"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "istockphoto-486672993-612x612.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/istockphoto-486672993-612x612.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Wood double hung windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "70"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "3",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "3"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "photo-1509573563917-a778dc0a5477.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/photo-1509573563917-a778dc0a5477.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood double hung windows"
+        }
+      },
+      "opening": {
+        "type": "Wood double hung windows",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "scrap",
+        "materials_salvage_value": "10"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "3",
+        "S3_refurb_effort": "2",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "steel-fire-doors.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/steel-fire-doors.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow metal doors"
+        }
+      },
+      "opening": {
+        "type": "Hollow metal doors",
+        "status": "intact"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "90"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "5",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "5",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "A"
+    },
+    {
+      "image_id": "stone-wall-1932117_640.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/stone-wall-1932117_640.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 23",
+          "name": "Metal casement windows"
+        }
+      },
+      "opening": {
+        "type": "Metal casement windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "80"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "window-3689218_1280.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-3689218_1280.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15",
+          "name": "Wood windows"
+        }
+      },
+      "opening": {
+        "type": "Wood windows",
+        "status": "severe_damage"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "mixed",
+        "materials_salvage_value": "30"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "2",
+        "S2_completeness": "3",
+        "S3_refurb_effort": "1",
+        "S4_surface_contamination": "2"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "true",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "D"
+    },
+    {
+      "image_id": "window-4768819_960_720.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-4768819_960_720.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal fixed windows"
+        }
+      },
+      "opening": {
+        "type": "Metal fixed windows",
+        "status": "intact"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "90"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "5",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "5"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "A"
+    },
+    {
+      "image_id": "window-7924525_640.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-7924525_640.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 17",
+          "name": "Plastic windows"
+        }
+      },
+      "opening": {
+        "type": "Metal fixed windows",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "75"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    },
+    {
+      "image_id": "wood-louvre-door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/wood-louvre-door.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "",
+          "name": "Flush wood doors"
+        }
+      },
+      "opening": {
+        "type": "Flush wood doors",
+        "status": "minor_wear"
+      },
+      "materials_gold": [],
+      "salvage_gold": {
+        "basis": "reuse",
+        "materials_salvage_value": "80"
+      },
+      "vision_salvage_gold": {
+        "S1_condition": "4",
+        "S2_completeness": "5",
+        "S3_refurb_effort": "4",
+        "S4_surface_contamination": "4"
+      },
+      "gates_gold": {
+        "suspected_regulated_hazard": "false",
+        "safety_critical_issue_present": "false"
+      },
+      "final_recommendation_gold": "B"
+    }
+  ]
+}
