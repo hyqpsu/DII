@@ -1,0 +1,4081 @@
+{
+  "project": "Salvage Assessment for Openings (Doors + Windows)",
+  "images": [
+    {
+      "image_id": "123240-T.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/123240-T.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.08
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.07
+          }
+        ]
+      },
+      "opening": {
+        "type": "double-leaf hollow metal, flush",
+        "status": "minor_wear",
+        "status_confidence": 90,
+        "status_description": "Two-leaf painted steel (utility) door with center astragal and functioning lever; surface scuffs and small paint chips only, hardware present and seated."
+      },
+      "materials": [
+        {
+          "name": "steel leaf (painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel frame/jamb",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "butt hinges (steel)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "lever lockset (stainless/steel)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "paint/powder coat finish",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "surface astragal (steel/aluminum)",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_1.jpg"
+        ],
+        "notes": "Solid metal construction with all hinges and handle present; only surface scuffs and small paint chips visible so cleaning and repaint expected."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 90,
+      "explanation": "Step 1: Visible cues \u2014 double flush leaves, painted sheet-metal face, exposed butt hinges, center astragal and lever lockset; brick surround indicates exterior/utility access.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: visible sheet-metal faces, butt hinges and commercial lever suggest HM construction.\n  2) 23-17 11 13 \u2014 Metal Doors: generic metal door grouping fits when exact hollow-metal detail is uncertain from photo.\n  3) 23-17 11 31 \u2014 Fire Doors: three-hinge pattern and commercial hardware could indicate a rated door though no label visible (lower confidence).\n  4) 23-17 11 00 \u2014 Doors: fallback generic category if metallic sub-type cannot be confirmed.\nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.70; 23-17 11 13: 0.15; 23-17 11 31: 0.08; 23-17 11 00: 0.07",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20221013_19_21_36_038_000_2s9Ef9rig0clHSdLO5EwsM2bFO13_F_3264_2448.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221013_19_21_36_038_000_2s9Ef9rig0clHSdLO5EwsM2bFO13_F_3264_2448.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and Rail Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 19",
+            "name": "Stile and Rail Wood Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 15 13",
+            "name": "Flush Wood Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "single-leaf stained wood, raised-panel (stile & rail)",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Solid-looking stained wood panel door with glossy finish; small surface wear and light scuffs but panels and frame appear intact."
+      },
+      "materials": [
+        {
+          "name": "solid wood (hardwood?)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "wood frame/jamb",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "varnish/stain finish",
+          "materials_recognition_value": 75
+        },
+        {
+          "name": "metal flush pull (possible sliding or pocket hardware)",
+          "materials_recognition_value": 50
+        }
+      ],
+      "salvage": {
+        "basis": "resale",
+        "materials_salvage_value": 75,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 3,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_2.jpg"
+        ],
+        "notes": "Good solid wood panels with intact finish though minor scuffs; likely reusable after light refinishing."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 single stained wood leaf with raised panels and glossy varnish; no visible metal frame or glazing.\nStep 2: Candidates \u2014\n  1) 23-17 11 15 19 \u2014 Stile and Rail Wood Doors: raised panel construction and visible rails/stiles match this category.\n  2) 23-17 11 15 \u2014 Wood Doors: general wood door grouping fits if panel construction is less certain.\n  3) 23-17 11 15 13 \u2014 Flush Wood Doors: included as a lower-confidence alternative if door were flush rather than panelled.\n  4) 23-17 11 00 \u2014 Doors: generic fallback if material/type cannot be confirmed.\nStep 3: Ranked with probabilities \u2014 23-17 11 15 19: 0.60; 23-17 11 15: 0.20; 23-17 11 15 13: 0.12; 23-17 11 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 68.7,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20221016_15_45_35_128_000_0xAuTsvwUKcqyaWS0XuKtc9sQN52_F_3264_2448.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221016_15_45_35_128_000_0xAuTsvwUKcqyaWS0XuKtc9sQN52_F_3264_2448.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 21",
+          "name": "Glazed Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 23",
+            "name": "All Glass Doors",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "single-leaf aluminum-framed door with upper glazing and lower solid panel",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Aluminum frame door with intact glazing and handle; dirt and minor scuffs visible but no broken glass or missing hardware."
+      },
+      "materials": [
+        {
+          "name": "aluminum frame",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "monolithic glazing (single-pane)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "composite/metal lower panel",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "powder coat paint (white)",
+          "materials_recognition_value": 75
+        },
+        {
+          "name": "lever/handle (aluminum/steel)",
+          "materials_recognition_value": 70
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 45,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_3.jpg"
+        ],
+        "notes": "Aluminum glazing system appears intact with handle present; cleaning, reseal or minor touch-up likely only work needed."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 single leaf with aluminum frame, large glazed upper lite and lower solid panel, white finish and exterior mounting.\nStep 2: Candidates \u2014\n  1) 23-17 11 21 \u2014 Glazed Doors: clear glazing in door leaf makes this the best match.\n  2) 23-17 11 13 \u2014 Metal Doors: aluminum/metal framing groups here if considered a metal door rather than specifically glazed.\n  3) 23-17 11 23 \u2014 All Glass Doors: lower probability because the door has a solid panel below the glazing.\n  4) 23-17 11 00 \u2014 Doors: generic fallback if type is ambiguous.\nStep 3: Ranked with probabilities \u2014 23-17 11 21: 0.60; 23-17 11 13: 0.20; 23-17 11 23: 0.10; 23-17 11 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 72.9,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20221016_19_39_43_095_000_3DNHiWlbW3TNoTt7y1JTlkaLIOE2_T_4160_3120.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221016_19_39_43_095_000_3DNHiWlbW3TNoTt7y1JTlkaLIOE2_T_4160_3120.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and Rail Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 19",
+            "name": "Stile and Rail Wood Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 19",
+            "name": "Composite Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "single-leaf carved/panel wood, painted (weathered)",
+        "status": "moderate_damage",
+        "status_confidence": 75,
+        "status_description": "Painted wood panel door with worn paint, surface grime and visible joint cracks; hardware present but door surface and joints show deterioration needing repair."
+      },
+      "materials": [
+        {
+          "name": "wood leaf (painted)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "metal surface hardware (hasp/bolt)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "paint finish (likely older)",
+          "materials_recognition_value": 70
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 2,
+        "S2_completeness": 3,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image_4.jpg"
+        ],
+        "notes": "Surface paint is worn and joints show cracking; hardware present but door will need repair/stripping and repainting before resale."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 painted, multi-panel wood door with worn finish, visible joint cracks and surface grime; hasp/bolt hardware visible.\nStep 2: Candidates \u2014\n  1) 23-17 11 15 19 \u2014 Stile and Rail Wood Doors: panel construction and moulding indicate stile-and-rail wood door.\n  2) 23-17 11 15 \u2014 Wood Doors: general wood door grouping fits if detailed style is uncertain.\n  3) 23-17 11 00 \u2014 Doors: fallback if material or construction cannot be confirmed.\n  4) 23-17 11 19 \u2014 Composite Doors: included at low probability in case the door is a composite faced unit rather than solid wood.\nStep 3: Ranked with probabilities \u2014 23-17 11 15 19: 0.60; 23-17 11 15: 0.20; 23-17 11 00: 0.12; 23-17 11 19: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 44.2,
+        "recommendation": "D",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20221017_18_51_05_755_000_1CGxNnZpkvShdCa5ZDTe8b8nVjQ2_F_4320_5760.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20221017_18_51_05_755_000_1CGxNnZpkvShdCa5ZDTe8b8nVjQ2_F_4320_5760.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 19",
+          "name": "Composite Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 19",
+            "name": "Composite Doors",
+            "probability": 0.5
+          },
+          {
+            "code": "23-17 11 17",
+            "name": "Plastic Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "single-leaf painted flush door (likely hollow/composite)",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Flush painted door with surface marks and a few scuffs; latching hardware (slide/bolt) present and door appears functional."
+      },
+      "materials": [
+        {
+          "name": "painted hollow/composite core (likely MDF/hollow-core)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "surface paint",
+          "materials_recognition_value": 65
+        },
+        {
+          "name": "surface-mounted bolts (steel)",
+          "materials_recognition_value": 75
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 3,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_5.jpg"
+        ],
+        "notes": "Flush painted leaf with surface bolts in place; moderate cleaning and minor fixings expected before reuse."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 65,
+      "explanation": "Step 1: Visible cues \u2014 single flush painted door, thin section consistent with hollow/composite core, surface bolts and handle present.\nStep 2: Candidates \u2014\n  1) 23-17 11 19 \u2014 Composite Doors: appearance and thin leaf suggest composite or hollow-core construction.\n  2) 23-17 11 17 \u2014 Plastic Doors: possible if door is PVC or plastic-faced (lower confidence based on visible texture).\n  3) 23-17 11 15 \u2014 Wood Doors: considered if door is solid or wood-faced but less likely from thin profile.\n  4) 23-17 11 00 \u2014 Doors: generic fallback.\nStep 3: Ranked with probabilities \u2014 23-17 11 19: 0.50; 23-17 11 17: 0.20; 23-17 11 15: 0.20; 23-17 11 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 60.0,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_191521739_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191521739_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.55
+          },
+          {
+            "code": "23-17 11 13 15",
+            "name": "Steel Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "double hinged, hollow-metal steel doors (commercial)",
+        "status": "minor_wear",
+        "status_confidence": 85,
+        "status_description": "Painted hollow-metal double-leaf; hardware (hinges and lever lockset) present and seated; minor scuffs and small surface abrasions near bottom but no visible distortion or missing hardware."
+      },
+      "materials": [
+        {
+          "name": "Steel leaf (painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "Steel frame/jamb",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "Butt hinges (steel, plated)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "Cylindrical lock/lever (stainless/plated steel)",
+          "materials_recognition_value": 75
+        },
+        {
+          "name": "Paint/enamel finish",
+          "materials_recognition_value": 70
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_01.jpg"
+        ],
+        "notes": "Door is structurally straight with all hinges and a functioning lockset visible; only surface scuffs and paint wear visible at low levels."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 double-leaf painted metal doors, visible butt hinges (three per side), lever lockset; no glazing and no bent leaves. \nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: visible sheet-metal face, commercial butt hinges, typical of hollow-metal construction. \n  2) 23-17 11 13 15 \u2014 Steel Doors: steel face and hardware indicate steel door family (slightly more general than hollow-metal). \n  3) 23-17 11 13 \u2014 Metal Doors: generic metal door category if specific hollow-metal detail is uncertain. \n  4) 23-17 11 00 \u2014 Doors: fallback generic doors classification. \nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.55; 23-17 11 13 15: 0.20; 23-17 11 13: 0.15; 23-17 11 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 80.0,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_191729470_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191729470_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal Fixed Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 13 23",
+            "name": "Metal Casement Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "large fixed metal-framed commercial window (multi-light curtain/vision unit)",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Large aluminum-framed fixed units with powder-coated finish; glass intact with surface streaking and dirt but no visible cracks or missing beads."
+      },
+      "materials": [
+        {
+          "name": "Aluminum frame/mullions (powder-coated)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "Insulating glazing unit (probable IGU/double-pane)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "Glazing gaskets/seals (rubber)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "Powder coat finish (teal/green)",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_02.jpg"
+        ],
+        "notes": "Aluminum mullions and IGUs appear intact but show surface streaking and soiling; likely require cleaning and minor seal inspection."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 large multi-light glazing with narrow metal mullions, teal powder-coated finish, continuous glass lites with no visible breakage. \nStep 2: Candidates \u2014\n  1) 23-17 13 13 11 \u2014 Metal Fixed Windows: large fixed lites and visible aluminum mullions match fixed metal-window systems. \n  2) 23-17 13 13 \u2014 Metal Windows: general metal window family if operability or fixed status is ambiguous. \n  3) 23-17 13 00 \u2014 Windows: generic fallback when specific metal window subtype uncertain. \n  4) 23-17 13 13 23 \u2014 Metal Casement Windows: lower probability since no casement hardware is visible. \nStep 3: Ranked with probabilities \u2014 23-17 13 13 11: 0.60; 23-17 13 13: 0.20; 23-17 13 00: 0.12; 23-17 13 13 23: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 72.9,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_191951950_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_191951950_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 17",
+          "name": "Plastic Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 17",
+            "name": "Plastic Windows",
+            "probability": 0.5
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.15
+          }
+        ]
+      },
+      "opening": {
+        "type": "double-hung / sliding sash windows (residential-style), white frames",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Paired narrow double-sash windows with white frames and screens; glass intact but streaked and frame shows mild soiling."
+      },
+      "materials": [
+        {
+          "name": "Vinyl (PVC) sash and frame",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "Monolithic glazing (single-pane likely)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "Window screens (fiberglass/metal)",
+          "materials_recognition_value": 75
+        },
+        {
+          "name": "Factory white finish",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 10,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image_03.jpg"
+        ],
+        "notes": "Frames and screens present and appear serviceable but glazing and frames show streaking/soiling; vinyl windows have low salvage market value."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 paired white-framed vertical windows with separate upper and lower sashes and visible screens; white finish typical of vinyl. \nStep 2: Candidates \u2014\n  1) 23-17 13 17 \u2014 Plastic Windows: white factory finish and profile indicate vinyl/plastic window units. \n  2) 23-17 13 13 \u2014 Metal Windows: possible if frames are thin aluminum rather than vinyl (lower probability). \n  3) 23-17 13 15 \u2014 Wood Windows: included as lower-probability alternative if historic wood cladding were present. \n  4) 23-17 13 00 \u2014 Windows: generic fallback. \nStep 3: Ranked with probabilities \u2014 23-17 13 17: 0.50; 23-17 13 13: 0.20; 23-17 13 15: 0.15; 23-17 13 00: 0.15",
+      "vision_salvage_result": {
+        "S_total_0to100": 58.9,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_192218922_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192218922_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal Fixed Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.5
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 29 15",
+            "name": "Impact Resistant Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.15
+          }
+        ]
+      },
+      "opening": {
+        "type": "large metal-framed fixed windows (storefront/office strip)",
+        "status": "moderate_damage",
+        "status_confidence": 60,
+        "status_description": "Glass lites intact but heavy vertical staining and water streaks on glazing and spandrel; staining suggests water run-off and possible seal/gasket deterioration above the frame."
+      },
+      "materials": [
+        {
+          "name": "Aluminum framing (anodized/painted)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "Insulating glazing unit or monolithic glazing (uncertain)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "Glazing gaskets/sealants",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "Concrete/stone spandrel (adjacent)",
+          "materials_recognition_value": 70
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 15,
+        "materials_salvage_value_confidence": 45
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image_04.jpg"
+        ],
+        "notes": "Glass and frames are present but heavy staining and possible water intrusion above the frame indicate moderate repair effort (cleaning and possible gasket/flash replacement)."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 65,
+      "explanation": "Step 1: Visible cues \u2014 wide metal-framed glazing with vertical mullions, clear vertical streaking on glass and staining on the soffit/spandrel above. \nStep 2: Candidates \u2014\n  1) 23-17 13 13 11 \u2014 Metal Fixed Windows: fixed large lites in metal frames match this category. \n  2) 23-17 13 13 \u2014 Metal Windows: general metal window family if subtype uncertain. \n  3) 23-17 13 29 15 \u2014 Impact Resistant Windows: included as lower probability for heavy commercial glazing though no impact labeling visible. \n  4) 23-17 13 00 \u2014 Windows: generic fallback. \nStep 3: Ranked with probabilities \u2014 23-17 13 13 11: 0.50; 23-17 13 13: 0.20; 23-17 13 29 15: 0.15; 23-17 13 00: 0.15",
+      "vision_salvage_result": {
+        "S_total_0to100": 61.3,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_192240417_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192240417_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 21",
+          "name": "Glazed Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.5
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 23 11",
+            "name": "Swinging All Glass Doors",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.12
+          }
+        ]
+      },
+      "opening": {
+        "type": "pair of aluminum-framed glazed swinging doors (storefront style)",
+        "status": "moderate_damage",
+        "status_confidence": 70,
+        "status_description": "Aluminum-framed glass doors with push/pull handles and full lites; glazing intact but lower door edges show corrosion/staining and visible soiling on frames requiring repair/cleaning."
+      },
+      "materials": [
+        {
+          "name": "Aluminum door leaves and frame (anodized/painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "Monolithic glazing (large lite)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "Surface-mounted pull handles (stainless/plated)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "Threshold (aluminum) with seal",
+          "materials_recognition_value": 70
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image_05.jpg"
+        ],
+        "notes": "Doors are complete with hardware and glazing intact but visible corrosion and heavy soiling at bottom rails will need cleaning and localized repair."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 pair of commercial glazed doors with aluminum frames, large glass lites, push/pull handles, and visible rust/discoloration at bottom rails. \nStep 2: Candidates \u2014\n  1) 23-17 11 21 \u2014 Glazed Doors: metal-framed doors with large lites fit glazed-door classification. \n  2) 23-17 11 13 \u2014 Metal Doors: general metal-door family since leaves are metal-framed. \n  3) 23-17 11 23 11 \u2014 Swinging All Glass Doors: lower probability as these are framed-glass rather than frameless all-glass. \n  4) 23-17 11 00 \u2014 Doors: generic fallback. \nStep 3: Ranked with probabilities \u2014 23-17 11 21: 0.50; 23-17 11 13: 0.20; 23-17 11 23 11: 0.18; 23-17 11 00: 0.12",
+      "vision_salvage_result": {
+        "S_total_0to100": 58.9,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_192259761_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192259761_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 13",
+            "name": "Flush Wood Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "double leaf, flush wood veneer with narrow vertical lites and bottom louvers",
+        "status": "moderate_damage",
+        "status_confidence": 70,
+        "status_description": "Veneer wear and screw/fastener holes at meeting stile and lower edge; narrow glazing intact; kickplates present but meeting stile shows surface damage and separation."
+      },
+      "materials": [
+        {
+          "name": "wood veneer (flush core likely)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "metal kickplates (stainless/painted steel)",
+          "materials_recognition_value": 95
+        },
+        {
+          "name": "narrow monolithic glazing (safety glazing unknown)",
+          "materials_recognition_value": 40
+        },
+        {
+          "name": "painted/metal frame (jamb)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "surface hardware: stainless/steel pull/plate and cylindrical lockset",
+          "materials_recognition_value": 85
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "img_01.jpg"
+        ],
+        "notes": "Moderate surface wear at meeting stile and some fastener holes visible; hardware and glazing present so completeness is good but some repair/refinish required."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 double wood veneer leaves with narrow vertical lites, bottom louvers and stainless kickplates, surface-mounted pull/lock visible. \nStep 2: Candidates \u2014\n  1) 23-17 11 15 13 \u2014 Flush Wood Doors: flat veneer face and simple profile indicate flush wood construction.\n  2) 23-17 11 15 \u2014 Wood Doors: generic wood-door category applies if construction detail uncertain.\n  3) 23-17 11 21 \u2014 Glazed Doors: narrow vision lites present so glazed-door category is relevant.\n  4) 23-17 11 00 \u2014 Doors: fallback general doors category if other specifics are uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 11 15 13: 0.60; 23-17 11 15: 0.20; 23-17 11 21: 0.12; 23-17 11 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 64.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_192308888_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192308888_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 13",
+            "name": "Flush Wood Doors",
+            "probability": 0.65
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "single leaf, flush wood veneer with narrow vertical lite and louver at bottom",
+        "status": "minor_wear",
+        "status_confidence": 80,
+        "status_description": "Overall sound: small scuffs and light surface wear across veneer and minor marks near bottom; lite intact, hardware and kickplate present."
+      },
+      "materials": [
+        {
+          "name": "wood veneer (flush core likely)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "metal kickplate (stainless/painted steel)",
+          "materials_recognition_value": 95
+        },
+        {
+          "name": "narrow monolithic glazing (safety glazing unknown)",
+          "materials_recognition_value": 45
+        },
+        {
+          "name": "surface-mounted hardware (push/pull plate, lockset)",
+          "materials_recognition_value": 85
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 50,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "img_02.jpg"
+        ],
+        "notes": "Door appears straight and hardware present; only light surface marks visible and glazing intact so low refurbishment needed."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 single flush wood veneer door with narrow vertical vision lite, bottom louver and metal kickplate, standard lock and pull/plate. \nStep 2: Candidates \u2014\n  1) 23-17 11 15 13 \u2014 Flush Wood Doors: smooth veneer face and simple profile match flush wood doors.\n  2) 23-17 11 15 \u2014 Wood Doors: general wood-door category appropriate if core type unknown.\n  3) 23-17 11 21 \u2014 Glazed Doors: presence of a vertical glazed lite supports glazed-door classification.\n  4) 23-17 11 00 \u2014 Doors: generic fallback category.\nStep 3: Ranked with probabilities \u2014 23-17 11 15 13: 0.65; 23-17 11 15: 0.18; 23-17 11 21: 0.12; 23-17 11 00: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_192325792_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192325792_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.08
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.04
+          }
+        ]
+      },
+      "opening": {
+        "type": "single leaf, painted hollow metal door (no glazing)",
+        "status": "minor_wear",
+        "status_confidence": 85,
+        "status_description": "Painted metal leaf with surface scratches and scuffs, hardware (cylindrical lockset) present; no visible structural damage or broken components."
+      },
+      "materials": [
+        {
+          "name": "painted hollow metal (steel) leaf",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "metal frame (painted steel)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "cylindrical lockset and steel knob",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "stainless/steel kick plate",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 25,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "img_03.jpg"
+        ],
+        "notes": "Solid painted metal door with intact hardware; surface scratches visible but structure and hardware appear serviceable."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 85,
+      "explanation": "Step 1: Visible cues \u2014 single painted metal door with smooth face, common cylindrical lock and kick plate, no glazing. \nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: painted steel leaf and commercial hardware match hollow-metal construction.\n  2) 23-17 11 13 \u2014 Metal Doors: general metal-door category if exact hollow-metal detail is uncertain.\n  3) 23-17 11 31 \u2014 Fire Doors: possible in institutional setting but no label or intumescent strips visible (lower confidence).\n  4) 23-17 11 00 \u2014 Doors: fallback generic category.\nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.70; 23-17 11 13: 0.18; 23-17 11 31: 0.08; 23-17 11 00: 0.04",
+      "vision_salvage_result": {
+        "S_total_0to100": 82.4,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_192502981_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_192502981_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 31",
+          "name": "Fire Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.55
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.25
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "double leaf, painted hollow metal with wired glazing lites and push/pull handles; surface closers",
+        "status": "intact",
+        "status_confidence": 90,
+        "status_description": "Wired glazing intact, surface closers and commercial pulls present; leaves appear plumb and hardware complete, minor scuffs only."
+      },
+      "materials": [
+        {
+          "name": "painted hollow metal (steel) leaves",
+          "materials_recognition_value": 95
+        },
+        {
+          "name": "wired safety glazing",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "surface-mounted closers and commercial pulls (aluminum/steel)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "metal hinges and threshold protection plates",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "scrap",
+        "materials_salvage_value": 10,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "img_04.jpg"
+        ],
+        "notes": "Wired glazing and closers indicate fire-rated assembly; hardware and glazing intact but regulatory restrictions reduce reuse value."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 85,
+      "explanation": "Step 1: Visible cues \u2014 painted metal double doors with wired glazing, surface closers, commercial pulls and butt hinges. \nStep 2: Candidates \u2014\n  1) 23-17 11 31 \u2014 Fire Doors: wired glass, closers and institutional hardware strongly suggest a fire-rated assembly.\n  2) 23-17 11 13 \u2014 Metal Doors: commercial painted steel construction fits metal-door classification.\n  3) 23-17 11 21 \u2014 Glazed Doors: presence of large glazed lites supports glazed-door code as well.\n  4) 23-17 11 00 \u2014 Doors: generic fallback if rating or construction is not confirmed.\nStep 3: Ranked with probabilities \u2014 23-17 11 31: 0.55; 23-17 11 13: 0.25; 23-17 11 21: 0.12; 23-17 11 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "C",
+        "capped_by_gates": true
+      }
+    },
+    {
+      "image_id": "20250618_193128368_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_193128368_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13",
+          "name": "Metal Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 13 23",
+            "name": "Metal Casement Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "large multi-lite metal window assembly (multi-panel, likely fixed/operable sashes)",
+        "status": "intact",
+        "status_confidence": 85,
+        "status_description": "Multiple panes and muntins with blinds present; glazing appears intact and frames square with no visible seal failure or cracking."
+      },
+      "materials": [
+        {
+          "name": "metal frame (likely aluminum, painted)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "insulated glazing unit (IGU probable)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "internal/external muntins or applied grid",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "weatherstrip/seal (not clearly visible)",
+          "materials_recognition_value": 30
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 5,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 5,
+        "evidence_photos": [
+          "img_05.jpg"
+        ],
+        "notes": "Glazing and frames look intact and clean; sizable assembly will require careful removal and handling if reused."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 large multi-lite white-painted metal window assembly with muntins and intact glazing, internal blinds visible. \nStep 2: Candidates \u2014\n  1) 23-17 13 13 \u2014 Metal Windows: aluminum/metal frame and commercial mullion divisions indicate metal windows.\n  2) 23-17 13 13 11 \u2014 Metal Fixed Windows: many panels appear fixed or non-projecting so fixed-window code is plausible.\n  3) 23-17 13 13 23 \u2014 Metal Casement Windows: individual sash hardware not clearly visible but some vertical seams suggest possible operable sashes (lower confidence).\n  4) 23-17 13 00 \u2014 Windows: general fallback category if operability or material uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 13 13: 0.60; 23-17 13 13 11: 0.20; 23-17 13 13 23: 0.12; 23-17 13 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 96.4,
+        "recommendation": "A",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250618_193149786_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250618_193149786_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal Fixed Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "arched fixed multi-pane (mullioned) window, historic-style",
+        "status": "moderate_damage",
+        "status_confidence": 80,
+        "status_description": "Many small muntins show rust and paint failure; glazing appears intact but some panes/textured glass and putty/muntin corrosion visible."
+      },
+      "materials": [
+        {
+          "name": "steel/metal sash and muntins (likely steel) - painted",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "monolithic/textured wired glass (small panes)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "painted finish (flaking/peeling)",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 15,
+        "materials_salvage_value_confidence": 40
+      },
+      "vision_salvage": {
+        "S1_condition": 2,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image_01.jpg"
+        ],
+        "notes": "Visible rust on muntins, flaking paint and intact small panes; refurbishment requires rust treatment, repaint and likely localized reglazing."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 tall arched multi-pane sash with narrow muntins, rust and flaking paint on frames, textured/wired small panes appear intact.\nStep 2: Candidates \u2014\n  1) 23-17 13 13 11 \u2014 Metal Fixed Windows: many small steel-like muntins and fixed multi-pane configuration indicate fixed metal sash.\n  2) 23-17 13 13 \u2014 Metal Windows: general metal window category matches visible metal sash and factory-style glazing.\n  3) 23-17 13 15 \u2014 Wood Windows: older multi-pane appearance could be wood in some historic installations (lower confidence due to visible rust).\n  4) 23-17 13 00 \u2014 Windows: generic fallback if material or operability can't be confirmed.\nStep 3: Ranked with probabilities \u2014 23-17 13 13 11: 0.70; 23-17 13 13: 0.12; 23-17 13 15: 0.10; 23-17 13 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 48.4,
+        "recommendation": "D",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_193851873_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_193851873_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal Fixed Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 21",
+            "name": "Projecting Windows",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "large fixed aluminum-framed glazing (rectangular with triangular top)",
+        "status": "minor_wear",
+        "status_confidence": 85,
+        "status_description": "Aluminum-framed glazing appears intact; glass is dirty/streaked and frame shows light surface wear but no visible breakage."
+      },
+      "materials": [
+        {
+          "name": "aluminum frame (anodized/painted)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "insulating glass unit or monolithic clear glass (likely IGU)",
+          "materials_recognition_value": 65
+        },
+        {
+          "name": "painted brick surround (not part of window salvage)",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_02.jpg"
+        ],
+        "notes": "Frame and glazing intact with surface dirt and streaking; likely only cleaning and minor seal checks required for reuse."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 large fixed glass panels with brown metal mullions, triangular top light, no visible hinge or operable hardware; glass is dirty but unbroken.\nStep 2: Candidates \u2014\n  1) 23-17 13 13 11 \u2014 Metal Fixed Windows: fixed large metal-framed, non-operable glazing is visible.\n  2) 23-17 13 13 \u2014 Metal Windows: general metal window category fits the aluminum frame and muntin grid.\n  3) 23-17 13 21 \u2014 Projecting Windows: triangular top suggests special geometry but no evidence of operability (lower confidence).\n  4) 23-17 13 00 \u2014 Windows: generic fallback if material or operability uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 13 13 11: 0.60; 23-17 13 13: 0.20; 23-17 13 21: 0.10; 23-17 13 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 77.1,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_193912221_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_193912221_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "single flush hollow-metal door, surface-mounted hinges, no visible latch hardware",
+        "status": "moderate_damage",
+        "status_confidence": 85,
+        "status_description": "Flush hollow-metal leaf with three butt hinges present but latching hardware appears removed and there is graffiti and some small holes on face."
+      },
+      "materials": [
+        {
+          "name": "hollow steel door leaf (painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel butt hinges",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "paint finish (coating intact but scuffed)",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 25,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 3,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_03.jpg"
+        ],
+        "notes": "Door is structurally straight with hinges present but latching hardware removed and surface graffiti; reuse possible after fitting new hardware and repaint."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": true
+      },
+      "grouping_confidence_level": 85,
+      "explanation": "Step 1: Visible cues \u2014 flush painted single leaf with three butt hinges, graffiti and small holes where hardware appears removed; face is steel-painted.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: butt hinges and flush metal face strongly indicate a hollow-metal door.\n  2) 23-17 11 13 \u2014 Metal Doors: broader metal door category fits if core type unknown.\n  3) 23-17 11 00 \u2014 Doors: generic fallback if rating or core cannot be confirmed.\n  4) 23-17 11 31 \u2014 Fire Doors: possible in some egress locations but no label or intumescent strips visible (low confidence).\nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.60; 23-17 11 13: 0.20; 23-17 11 00: 0.15; 23-17 11 31: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 68.7,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_194036261_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_194036261_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.65
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 19",
+            "name": "Composite Doors",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "single hollow-metal door in metal siding with small vertical lite and lever handle",
+        "status": "minor_wear",
+        "status_confidence": 80,
+        "status_description": "Painted metal door with window lite and lever hardware in place; threshold area shows minor wear but door appears serviceable."
+      },
+      "materials": [
+        {
+          "name": "hollow steel door leaf (painted)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "aluminum/metal-framed lite (glazed)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "lever lockset (stainless/steel)",
+          "materials_recognition_value": 75
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 35,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_04.jpg"
+        ],
+        "notes": "Door and hardware present and appear functional; only cosmetic cleaning and minor threshold work visible."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 85,
+      "explanation": "Step 1: Visible cues \u2014 painted flush metal door on metal siding with small vertical glazing lite and a lever handle; hinges and threshold visible.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: flush metal face and typical hinge/leaf detail indicate hollow-metal construction.\n  2) 23-17 11 13 \u2014 Metal Doors: general metal doors category fits the observed materials and hardware.\n  3) 23-17 11 19 \u2014 Composite Doors: some painted doors can be composite but visible metal hinges and frame favor metal (lower confidence).\n  4) 23-17 11 00 \u2014 Doors: generic fallback if core type remains uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.65; 23-17 11 13: 0.15; 23-17 11 19: 0.10; 23-17 11 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 82.4,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_194345563_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_194345563_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.08
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.07
+          }
+        ]
+      },
+      "opening": {
+        "type": "single flush hollow-metal door (exterior) with evidence of bottom rust and three lock/escutcheon holes",
+        "status": "moderate_damage",
+        "status_confidence": 85,
+        "status_description": "Painted steel leaf with rust at the bottom jamb and threshold area; three round escutcheon/lock holes and staining indicate weathering and localized corrosion."
+      },
+      "materials": [
+        {
+          "name": "hollow steel door leaf (painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel butt hinges",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "corrosion/rust at bottom",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 2,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image_05.jpg"
+        ],
+        "notes": "Bottom jamb corrosion and staining visible; hinge hardware present but bottom rust likely requires repair or replacement for safe reuse."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": true
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 flush metal exterior door with three round lock/escutcheon holes and visible rust at the bottom jamb/threshold.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: typical flush painted steel leaf and hinge detail indicate hollow-metal construction.\n  2) 23-17 11 13 \u2014 Metal Doors: general metal door classification fits the observed materials and hardware.\n  3) 23-17 11 31 \u2014 Fire Doors: exterior service doors could be fire-rated but no label or seals visible (low confidence).\n  4) 23-17 11 00 \u2014 Doors: generic fallback if rating/core uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.70; 23-17 11 13: 0.15; 23-17 11 31: 0.08; 23-17 11 00: 0.07",
+      "vision_salvage_result": {
+        "S_total_0to100": 50.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_195000368_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_195000368_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 17",
+          "name": "Metal Double Hung Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 13 17",
+            "name": "Metal Double Hung Windows",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 13 13",
+            "name": "Metal Horizontal Sliding Windows",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "double-hung metal window with lower hopper/vent",
+        "status": "minor_wear",
+        "status_confidence": 80,
+        "status_description": "Aluminum-frame, vertically divided window with intact glazing and operable lower hopper/vent; paint wear and light oxidation on frame and beads but no broken glass."
+      },
+      "materials": [
+        {
+          "name": "aluminum frame/sash",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "monolithic glass (single-pane)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "painted finish (white/cream)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "glazing beads/putty (painted)",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "window_01.jpg"
+        ],
+        "notes": "Frame and sash intact with paint wear and light oxidation; glazing present and unbroken, lower hopper and screen in place so only moderate cleaning and repainting expected."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 painted aluminum frame and vertical meeting rail, two tall sash lights above a smaller hopper/screen; glass intact and beads painted. \nStep 2: Candidates \u2014\n  1) 23-17 13 13 17 \u2014 Metal Double Hung Windows: vertical stacked sash with apparent operable lower sash suits double-hung metal window classification.\n  2) 23-17 13 13 11 \u2014 Metal Fixed Windows: some upper lights may be fixed, so a fixed-window code is plausible if operability is limited.\n  3) 23-17 13 13 13 \u2014 Metal Horizontal Sliding Windows: similar metal-frame window families include sliding types, considered as a lower-confidence alternative.\n  4) 23-17 13 00 \u2014 Windows: generic fallback if specific operable type cannot be confirmed. \nStep 3: Ranked with probabilities \u2014 23-17 13 13 17: 0.70; 23-17 13 13 11: 0.12; 23-17 13 13 13: 0.10; 23-17 13 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 64.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_195401661_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_195401661_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.72
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.08
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "pair of flush hollow-metal service doors",
+        "status": "moderate_damage",
+        "status_confidence": 85,
+        "status_description": "Flush steel pair with lever lockset and strike; scuffs, surface scratches and some corner rust visible at threshold but no broken glass or full section loss."
+      },
+      "materials": [
+        {
+          "name": "steel door leaf (hollow metal)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel frame",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "surface-mounted lever lockset (steel/lever)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "painted finish (gray)",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "doors_02.jpg"
+        ],
+        "notes": "Doors appear structurally intact with all core hardware present but show surface abrasion, scuffs and localized rust at base requiring cleaning and spot paint or minor corrosion treatment."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 flush, painted steel pair with visible seam at meeting stile, lever lockset installed, scuffs and rust at bottom corners. \nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: typical flush steel appearance and riveted/fastened edges match hollow-metal construction.\n  2) 23-17 11 13 \u2014 Metal Doors: generic metal-door family applies if internal construction cannot be confirmed.\n  3) 23-17 11 31 \u2014 Fire Doors: common for exterior/service metal pairs, possible if labels exist (not visible).\n  4) 23-17 11 00 \u2014 Doors: fallback generic classification. \nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.72; 23-17 11 13: 0.15; 23-17 11 31: 0.08; 23-17 11 00: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 58.9,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_201547230_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201547230_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood Double Hung Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15 17",
+            "name": "Wood Double Hung Windows",
+            "probability": 0.68
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.14
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "paired wood sash windows with divided lights",
+        "status": "moderate_damage",
+        "status_confidence": 80,
+        "status_description": "Painted wood frames and muntins with heavy paint failure and surface checking; glass appears intact but wood shows peeling and localized decay at trim."
+      },
+      "materials": [
+        {
+          "name": "wood sash and frame",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "single-pane glazing (monolithic)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "paint finish (green) with peeling",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "wood muntins/divided lights",
+          "materials_recognition_value": 85
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 2,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "window_03.jpg"
+        ],
+        "notes": "Wood frames and muntins show heavy paint peeling and localized surface decay; glass intact but wood likely requires stripping, selective rot repair, and repainting."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 green-painted wood jambs, muntins with divided lights, heavy paint flaking and checking on trim; glass present and unbroken. \nStep 2: Candidates \u2014\n  1) 23-17 13 15 17 \u2014 Wood Double Hung Windows: traditional wooden divided-light double-sash appearance fits this code.\n  2) 23-17 13 15 \u2014 Wood Windows: generic wood-window classification if operability or sash type is uncertain.\n  3) 23-17 13 00 \u2014 Windows: fallback generic code for uncertainty in specific subtype.\n  4) 23-17 13 13 11 \u2014 Metal Fixed Windows: unlikely but listed as a low-probability alternative if frames were metal (contradicted by visual wood texture). \nStep 3: Ranked with probabilities \u2014 23-17 13 15 17: 0.68; 23-17 13 15: 0.14; 23-17 13 00: 0.10; 23-17 13 13 11: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 48.4,
+        "recommendation": "D",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_201606175_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201606175_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and Rail Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 19",
+            "name": "Stile and Rail Wood Doors",
+            "probability": 0.78
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.07
+          },
+          {
+            "code": "23-17 11 19",
+            "name": "Composite Doors",
+            "probability": 0.03
+          }
+        ]
+      },
+      "opening": {
+        "type": "solid wood panel exterior door (stile-and-rail, painted)",
+        "status": "minor_wear",
+        "status_confidence": 85,
+        "status_description": "Painted solid wood panel door with antique/oxidized mortise hardware; surface scuffs and light finish wear but no visible structural damage."
+      },
+      "materials": [
+        {
+          "name": "solid wood door leaf (stile-and-rail)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "wood jamb",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "mortise/flush hardware (brass/bronze patina)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "paint finish (green)",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 50,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "door_04.jpg"
+        ],
+        "notes": "Door is structurally sound and complete with hardware present; cleaning, hardware polishing or replacement, and touch-up painting are likely sufficient for reuse."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 85,
+      "explanation": "Step 1: Visible cues \u2014 painted, raised-panel wood door with stile-and-rail profiles, visible hinges and mortise-style hardware showing patina. \nStep 2: Candidates \u2014\n  1) 23-17 11 15 19 \u2014 Stile and Rail Wood Doors: the visible panel profiles and joinery match a stile-and-rail wood door.\n  2) 23-17 11 15 \u2014 Wood Doors: generic wood-door code applies if subtype detail were uncertain.\n  3) 23-17 11 00 \u2014 Doors: fallback generic classification if materials could not be confirmed.\n  4) 23-17 11 19 \u2014 Composite Doors: low probability alternative if leaf were composite rather than solid wood (not supported visually). \nStep 3: Ranked with probabilities \u2014 23-17 11 15 19: 0.78; 23-17 11 15: 0.12; 23-17 11 00: 0.07; 23-17 11 19: 0.03",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20250619_201649827_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20250619_201649827_iOS.png",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood Double Hung Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15 17",
+            "name": "Wood Double Hung Windows",
+            "probability": 0.66
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.16
+          },
+          {
+            "code": "23-17 13 21",
+            "name": "Projecting Windows",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "wood sash window with divided lights and lower single sash",
+        "status": "moderate_damage",
+        "status_confidence": 78,
+        "status_description": "Divided-light wood sash with heavy surface paint failure and probable localized wood deterioration at muntins and sash rails; glazing intact."
+      },
+      "materials": [
+        {
+          "name": "wood frame and sash",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "single-pane glass",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "painted finish (green/cream)",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 25,
+        "materials_salvage_value_confidence": 55
+      },
+      "vision_salvage": {
+        "S1_condition": 2,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "window_05.jpg"
+        ],
+        "notes": "Heavy paint failure and checking on wood surfaces require stripping and selective repair; glass and many muntins remain present which supports limited salvage after refurbishment."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 72,
+      "explanation": "Step 1: Visible cues \u2014 rectangular wood sash with upper divided lights and lower sash, heavy peeling paint on muntins and trim; glass intact. \nStep 2: Candidates \u2014\n  1) 23-17 13 15 17 \u2014 Wood Double Hung Windows: traditional wood two-sash arrangement with divided lights fits this subtype.\n  2) 23-17 13 15 \u2014 Wood Windows: broader wood window category if operability is uncertain.\n  3) 23-17 13 21 \u2014 Projecting Windows: some divided-light historic windows are projecting types, considered as a lower-confidence alternative.\n  4) 23-17 13 00 \u2014 Windows: generic fallback classification. \nStep 3: Ranked with probabilities \u2014 23-17 13 15 17: 0.66; 23-17 13 15: 0.16; 23-17 13 21: 0.10; 23-17 13 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 48.4,
+        "recommendation": "D",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "How-To-Build-A-Bench-From-An-Old-Door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/How-To-Build-A-Bench-From-An-Old-Door.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 19",
+          "name": "Stile and Rail Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 19",
+            "name": "Stile and Rail Wood Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 15 13",
+            "name": "Flush Wood Doors",
+            "probability": 0.08
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.07
+          }
+        ]
+      },
+      "opening": {
+        "type": "single hinged, stile-and-rail wood panel door (leaf only)",
+        "status": "moderate_damage",
+        "status_confidence": 80,
+        "status_description": "Solid wood 4-panel door with heavy surface abrasion, paint/finish loss and the lock/latch cutout missing hardware; hinges partially present but some fasteners appear absent \u2014 requires repair and hardware replacement."
+      },
+      "materials": [
+        {
+          "name": "solid wood (stile-and-rail panel)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "paint/enamel (old, flaking)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "steel hinge hardware remnants",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 2,
+        "S2_completeness": 2,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image1.jpg"
+        ],
+        "notes": "Visible deep surface abrasion, missing latch hardware and peeling finish; hinges partially present but some fasteners look absent so moderate repair and replacement of hardware needed."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 four-panel solid wood leaf, stile-and-rail construction, heavy surface abrasion and flaking paint; latch cutout present but lockset missing.\nStep 2: Candidates \u2014\n  1) 23-17 11 15 19 \u2014 Stile-and-rail panels match the visible recessed panels and rails/stiles.\n  2) 23-17 11 15 \u2014 Wood Doors: generic category for an identifiable wooden leaf if panel type uncertain to buyers.\n  3) 23-17 11 15 13 \u2014 Flush Wood Doors: included as a lower-probability alternative if panels were later replaced/veneered (less likely).\n  4) 23-17 11 00 \u2014 Doors: generic fallback if specific wood-door subcategory is uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 11 15 19: 0.70; 23-17 11 15: 0.15; 23-17 11 15 13: 0.08; 23-17 11 00: 0.07",
+      "vision_salvage_result": {
+        "S_total_0to100": 40.0,
+        "recommendation": "D",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "IMG-20240509-WA0122.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/IMG-20240509-WA0122.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 31",
+          "name": "Fire Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.25
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "double metal doors, likely hollow-metal with narrow vision lites and surface-mounted closers (pair)",
+        "status": "minor_wear",
+        "status_confidence": 85,
+        "status_description": "Commercial hollow-metal double doors with overhead closers and narrow vision lites; finish is intact with minor scuffs and dirt at the bottom; hardware (closers, hinges, lever/lock) present and seated."
+      },
+      "materials": [
+        {
+          "name": "hollow-metal steel leaf (painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel frame/jamb (painted)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "monolithic glazing (narrow vision lite)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "surface-mounted closers and stainless hinge hardware",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 50,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image2.jpg"
+        ],
+        "notes": "Commercial closers, intact vision lites and hinges present indicate high completeness and only light cosmetic cleaning/paint touch-up required."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 pair of painted metal leaves with narrow vertical glazed lites, surface-mounted closers and commercial hinge hardware.\nStep 2: Candidates \u2014\n  1) 23-17 11 31 \u2014 Fire Doors: presence of closers and commercial vision lites suggest these may be rated egress/fire doors.\n  2) 23-17 11 13 \u2014 Metal Doors: obvious painted hollow-metal construction fits this category.\n  3) 23-17 11 21 \u2014 Glazed Doors: vertical vision lites make the glazed-door category plausible for classification.\n  4) 23-17 11 00 \u2014 Doors: generic fallback if rating or construction details are not confirmed.\nStep 3: Ranked with probabilities \u2014 23-17 11 31: 0.60; 23-17 11 13: 0.25; 23-17 11 21: 0.10; 23-17 11 00: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "IMG_4386.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/IMG_4386.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 21",
+          "name": "Glazed Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.25
+          },
+          {
+            "code": "23-17 11 15 19",
+            "name": "Stile and Rail Wood Doors",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "single exterior wood entry door with multi-lite glazing (9-lite), mortised hinges, knob/dedbolt",
+        "status": "intact",
+        "status_confidence": 90,
+        "status_description": "Wood entry door with multi-pane glazed upper section and two lower raised panels; paint finish intact and hardware (hinges, knob and deadbolt) present \u2014 appears serviceable with normal weathering."
+      },
+      "materials": [
+        {
+          "name": "solid wood door leaf",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "single-pane glazing (monolithic) with muntins",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "paint finish",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel/brass knob and deadbolt hardware",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 65,
+        "materials_salvage_value_confidence": 75
+      },
+      "vision_salvage": {
+        "S1_condition": 5,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 5,
+        "S4_surface_contamination": 5,
+        "evidence_photos": [
+          "image3.jpg"
+        ],
+        "notes": "Glazing and hardware present and the painted finish appears intact; minimal work expected to prepare for resale/reuse."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 85,
+      "explanation": "Step 1: Visible cues \u2014 painted wood leaf with 9-lite glazed upper section, visible hinges and knob/deadbolt; raised lower panels indicate a wood stile-and-rail entry door.\nStep 2: Candidates \u2014\n  1) 23-17 11 21 \u2014 Glazed Doors: clear multi-lite glazing is the dominant visible characteristic.\n  2) 23-17 11 15 \u2014 Wood Doors: construction appears to be wood entry door which supports this class.\n  3) 23-17 11 15 19 \u2014 Stile and Rail Wood Doors: panel profiles match a stile-and-rail form (lower confidence than glazed category).\n  4) 23-17 11 00 \u2014 Doors: generic fallback if material/assembly can\u2019t be confirmed on inspection.\nStep 3: Ranked with probabilities \u2014 23-17 11 21: 0.60; 23-17 11 15: 0.25; 23-17 11 15 19: 0.10; 23-17 11 00: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 100.0,
+        "recommendation": "A",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "Metal%20door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/Metal%20door.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13",
+          "name": "Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 49",
+            "name": "Security Rated Door",
+            "probability": 0.08
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.07
+          }
+        ]
+      },
+      "opening": {
+        "type": "single-leaf exterior hollow-metal door (set in brick opening); commercial/utility",
+        "status": "minor_wear",
+        "status_confidence": 85,
+        "status_description": "Painted hollow-metal exterior door mounted in brick with lever hardware and thresholds; some scuffs and minor dents at the bottom but hardware and frame appear intact."
+      },
+      "materials": [
+        {
+          "name": "hollow-metal steel leaf (painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel frame/jamb",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "stainless/steel lever hardware and keypad",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "aluminum threshold",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image4.jpg"
+        ],
+        "notes": "Doors appear structurally sound with all core hardware present; small dents and scuffs require minor straightening/painting to resell."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 exterior painted metal leaf set in brick, lever hardware and visible threshold; small dents and keyed lock evident.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 \u2014 Metal Doors: obvious painted steel construction and commercial hardware.\n  2) 23-17 11 31 \u2014 Fire Doors: possible if installed for egress in a commercial facade (closer/labels not visible from photo).\n  3) 23-17 11 49 \u2014 Security Rated Door: keypad and robust hardware make this a lower-probability candidate for security classification.\n  4) 23-17 11 00 \u2014 Doors: generic fallback if rating/details can\u2019t be confirmed.\nStep 3: Ranked with probabilities \u2014 23-17 11 13: 0.70; 23-17 11 31: 0.15; 23-17 11 49: 0.08; 23-17 11 00: 0.07",
+      "vision_salvage_result": {
+        "S_total_0to100": 82.4,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "PXL_20240924_1622253411.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/PXL_20240924_1622253411.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13",
+          "name": "Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 49",
+            "name": "Security Rated Door",
+            "probability": 0.08
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.07
+          }
+        ]
+      },
+      "opening": {
+        "type": "single hollow-metal exterior door with lever hardware and surface-mounted keyed lock box",
+        "status": "minor_wear",
+        "status_confidence": 80,
+        "status_description": "Painted steel door in brick opening with lever handle and external keyed lock box; small cosmetic dents and scuffs, hardware present and appears serviceable."
+      },
+      "materials": [
+        {
+          "name": "hollow-metal steel leaf (painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel hinges and lever hardware",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "external keyed lockbox (zinc/steel)",
+          "materials_recognition_value": 70
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 45,
+        "materials_salvage_value_confidence": 65
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image5.jpg"
+        ],
+        "notes": "All core components visible and intact; minor dents/scuffs only \u2014 removal and reconditioning expected rather than full replacement."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 78,
+      "explanation": "Step 1: Visible cues \u2014 single painted metal leaf with lever hardware, external keyed box and visible hinges set in brickwork.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 \u2014 Metal Doors: clear painted steel construction and commercial hardware.\n  2) 23-17 11 31 \u2014 Fire Doors: possible if installed for egress, but labeling not visible in photo.\n  3) 23-17 11 49 \u2014 Security Rated Door: external lockbox suggests controlled access but rating is not confirmed.\n  4) 23-17 11 00 \u2014 Doors: generic fallback if details remain unverified.\nStep 3: Ranked with probabilities \u2014 23-17 11 13: 0.70; 23-17 11 31: 0.15; 23-17 11 49: 0.08; 23-17 11 00: 0.07",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "Smoky-bronze-patinated-entrance-door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/Smoky-bronze-patinated-entrance-door.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 15",
+          "name": "Steel Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 15",
+            "name": "Steel Doors",
+            "probability": 0.65
+          },
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "single hinged metal flush door (modern decorative slab), likely steel slab in metal frame, exterior entry",
+        "status": "intact",
+        "status_confidence": 85,
+        "status_description": "Door leaf and frame appear straight and square with even reveals; long pull handle, cylinder lock and frame present; surface shows intentional patina/finish but no visible dents, cracks, or missing hardware."
+      },
+      "materials": [
+        {
+          "name": "steel leaf (metal slab)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "metal (steel) frame/jamb",
+          "materials_recognition_value": 75
+        },
+        {
+          "name": "stainless/steel pull handle and cylinder lockset",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "patinated/powder-coated finish (metal patina)",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_01.png"
+        ],
+        "notes": "Leaf and frame look structurally sound with complete hardware (long pull, lock); finish is intentional patina so only light cleaning and lock servicing likely."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 80,
+      "explanation": "Step 1: Visible cues \u2014 single large metal slab leaf with vertical decorative grooves, long vertical pull, cylinder lock present, metal frame and even reveals.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 15 \u2014 Steel Doors: slab appears to be fabricated steel with metal finish and exterior hardware.\n  2) 23-17 11 13 11 \u2014 Hollow Metal Doors: possible if slab is hollow-metal construction (less visible from face).\n  3) 23-17 11 13 \u2014 Metal Doors: generic metal door category if construction details are unknown.\n  4) 23-17 11 00 \u2014 Doors: fallback generic door classification if specific metal door types are uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 11 13 15: 0.65; 23-17 11 13 11: 0.18; 23-17 11 13: 0.12; 23-17 11 00: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "aged-wooden-windows-free-photo.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/aged-wooden-windows-free-photo.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood Double Hung Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15 17",
+            "name": "Wood Double Hung Windows",
+            "probability": 0.55
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.25
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "wood-framed divided-light window (appears as traditional double-hung or two stacked sashes)",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Painted wood frames with muntins and intact glass; cosmetic weathering and surface wear but glazing appears whole and beads present."
+      },
+      "materials": [
+        {
+          "name": "wood sash and frame (painted)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "single-pane monolithic glass",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "paint finish (weathered)",
+          "materials_recognition_value": 70
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 40
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_02.png"
+        ],
+        "notes": "Glass intact and muntins present but paint/weathering visible; likely reusable after paint touch-up and limited repair."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 paired wood-framed divided-light windows with muntins and curtains behind, painted finish showing age but glass intact.\nStep 2: Candidates \u2014\n  1) 23-17 13 15 17 \u2014 Wood Double Hung Windows: classic two-sash look and muntin arrangement suggests double-hung style.\n  2) 23-17 13 15 \u2014 Wood Windows: general wood window category if sash type is ambiguous from distance.\n  3) 23-17 13 00 \u2014 Windows: generic fallback when material/type not fully confirmed.\n  4) 23-17 13 13 11 \u2014 Metal Fixed Windows: unlikely but included for lower-probability alternative if frames are metal on closer inspection.\nStep 3: Ranked with probabilities \u2014 23-17 13 15 17: 0.55; 23-17 13 15: 0.25; 23-17 13 00: 0.15; 23-17 13 13 11: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 64.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "daa9723d2811c1b03d235d5f190ef5b5.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/daa9723d2811c1b03d235d5f190ef5b5.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 11",
+          "name": "Wood Fixed Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15 11",
+            "name": "Wood Fixed Windows",
+            "probability": 0.5
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.25
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "other",
+            "name": "other",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "old wood-framed multi-lite window (likely fixed or simple casement), single-pane glazing",
+        "status": "severe_damage",
+        "status_confidence": 90,
+        "status_description": "Extensive paint failure and visible rot/decay at sill and lower rail; glazing present but frame and sill show section loss and detachment of paint/putty."
+      },
+      "materials": [
+        {
+          "name": "wood sash/frame (degraded, rotted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "single-pane glazing (monolithic)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "old paint/putty (flaking)",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "scrap",
+        "materials_salvage_value": 10,
+        "materials_salvage_value_confidence": 80
+      },
+      "vision_salvage": {
+        "S1_condition": 1,
+        "S2_completeness": 3,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 1,
+        "evidence_photos": [
+          "image_03.png"
+        ],
+        "notes": "Heavy paint flaking and decayed sill indicate significant repair or replacement; glass is intact but frame integrity is poor."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 close-up of wooden frame with heavy paint flaking, split/soft sill and intact glass panes with failing putty.\nStep 2: Candidates \u2014\n  1) 23-17 13 15 11 \u2014 Wood Fixed Windows: appearance of old single-pane wood unit that may be fixed in place.\n  2) 23-17 13 15 \u2014 Wood Windows: general wood window category given construction and finish.\n  3) 23-17 13 00 \u2014 Windows: generic fallback if type is uncertain.\n  4) other \u2014 Other: included in case unit is a specialty/masonry-mounted historic assembly not covered above.\nStep 3: Ranked with probabilities \u2014 23-17 13 15 11: 0.50; 23-17 13 15: 0.25; 23-17 13 00: 0.15; other: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 30.2,
+        "recommendation": "D",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "door0000002.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/door0000002.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 13",
+            "name": "Flush Wood Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 11 19",
+            "name": "Composite Doors",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.05
+          }
+        ]
+      },
+      "opening": {
+        "type": "single flush interior door (likely hollow-core with painted veneer)",
+        "status": "minor_wear",
+        "status_confidence": 80,
+        "status_description": "Interior painted flush door with visible butt hinges and lever set; surface shows small cosmetic wear but no structural defects visible."
+      },
+      "materials": [
+        {
+          "name": "hollow-core composite door leaf (wood-veneer or laminate finish)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "paint finish (interior)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "wood frame/jamb",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "steel lever and butt hinges",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_04.png"
+        ],
+        "notes": "Typical interior flush door in serviceable condition; minor cleaning/paint touch-up and new hardware if required."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 painted flush interior door with three butt hinges visible and a modern lever/lockset; surface uniform and no visible distortion.\nStep 2: Candidates \u2014\n  1) 23-17 11 15 13 \u2014 Flush Wood Doors: matches the plain, flat-faced flush door style shown.\n  2) 23-17 11 15 \u2014 Wood Doors: general wood door category if core construction is uncertain.\n  3) 23-17 11 19 \u2014 Composite Doors: alternative if door is composite/hollow-core rather than solid wood.\n  4) 23-17 11 00 \u2014 Doors: generic fallback.\nStep 3: Ranked with probabilities \u2014 23-17 11 15 13: 0.70; 23-17 11 15: 0.15; 23-17 11 19: 0.10; 23-17 11 00: 0.05",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "image_1661521765956_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661521765956_2_right.jpeg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 23",
+          "name": "Roof Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 23",
+            "name": "Roof Windows",
+            "probability": 0.45
+          },
+          {
+            "code": "23-17 13 15 11",
+            "name": "Wood Fixed Windows",
+            "probability": 0.25
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "multi-lite roof/overhead fixed window (skylight) with muntins \u2014 internal view",
+        "status": "unknown",
+        "status_confidence": 30,
+        "status_description": "Overexposed interior photo prevents clear assessment of glazing condition, seals, or frame joints; need closer daylight exterior/interior close-ups of glazing edges, bead, and sill/flashings to assess."
+      },
+      "materials": [
+        {
+          "name": "glazing (unknown type - possibly single-pane small lights)",
+          "materials_recognition_value": 40
+        },
+        {
+          "name": "frame/muntins (painted wood or metal, uncertain)",
+          "materials_recognition_value": 40
+        },
+        {
+          "name": "trim (painted interior trim)",
+          "materials_recognition_value": 50
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 30
+      },
+      "vision_salvage": {
+        "S1_condition": 2,
+        "S2_completeness": 2,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_05.png"
+        ],
+        "notes": "Image is overexposed making it hard to judge seal/integrity; muntins and glazing pattern visible but condition of putty/seals unknown."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 45,
+      "explanation": "Step 1: Visible cues \u2014 interior view of a multi-lite overhead/roof window with many small panes and curved muntin layout but heavy backlight/overexposure hides details.\nStep 2: Candidates \u2014\n  1) 23-17 13 23 \u2014 Roof Windows: skylight/roof window is the closest match to the overhead multi-lite assembly.\n  2) 23-17 13 15 11 \u2014 Wood Fixed Windows: possible if assembly is wood-framed fixed glazing with muntins.\n  3) 23-17 13 00 \u2014 Windows: generic fallback given uncertain materials and condition.\n  4) 23-17 13 13 11 \u2014 Metal Fixed Windows: included as lower-probability if muntins/frames are metal rather than wood.\nStep 3: Ranked with probabilities \u2014 23-17 13 23: 0.45; 23-17 13 15 11: 0.25; 23-17 13 00: 0.20; 23-17 13 13 11: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 45.3,
+        "recommendation": "D",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "image_1661522681013_1_left.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661522681013_1_left.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15",
+          "name": "Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "transom / glazed wooden leaf (upper interior)",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Painted wood transom-style leaf with multiple small lites; glass intact and finish shows light wear."
+      },
+      "materials": [
+        {
+          "name": "painted solid wood (leaf/frame)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "monolithic glass lites",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "metal glazing muntins/fasteners (likely steel)",
+          "materials_recognition_value": 50
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 55,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_01.jpg"
+        ],
+        "notes": "Transom leaf and lites appear intact with painted finish; moderate cleaning and minor touch-up expected."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 painted wood transom/leaf with multiple small glass lites and muntins, painted finish shows light wear.\nStep 2: Candidates \u2014\n  1) 23-17 11 15 \u2014 Wood Doors: painted wood panel/leaf construction visible and predominant.\n  2) 23-17 11 21 \u2014 Glazed Doors: multiple lites set into a door-like leaf suggest glazed door/transom use.\n  3) 23-17 13 15 \u2014 Wood Windows: grid glazing resembles wood-window muntins so window code is a secondary possibility.\n  4) 23-17 11 00 \u2014 Doors: generic fallback if specific wood/glazed classification is uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 11 15: 0.60; 23-17 11 21: 0.20; 23-17 13 15: 0.12; 23-17 11 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 78.2,
+        "recommendation": "C",
+        "capped_by_gates": true
+      }
+    },
+    {
+      "image_id": "image_1661525621187_1_left.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661525621187_1_left.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15",
+          "name": "Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "single hinged, 4-panel wood door with upper glazing",
+        "status": "minor_wear",
+        "status_confidence": 75,
+        "status_description": "Painted solid/stile-and-rail wood door with upper glass; hardware present though aged and paint-chipped areas visible near latch."
+      },
+      "materials": [
+        {
+          "name": "painted wood (stile-and-rail or solid core)",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "monolithic glass (single glazed sash)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "metal lockset/strike (steel/bronze, surface mounted)",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 50,
+        "materials_salvage_value_confidence": 65
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_02.jpg",
+          "image_03.jpg"
+        ],
+        "notes": "Door is complete with hardware and glazing but shows paint chips and aged hardware that will need cleaning and minor repair."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 painted, 4-panel wood door with two glazing lites and surface-mounted lock/hardware; finish shows chipping.\nStep 2: Candidates \u2014\n  1) 23-17 11 15 \u2014 Wood Doors: construction and painted finish indicate wood door.\n  2) 23-17 11 21 \u2014 Glazed Doors: upper lites make glazed-door classification plausible.\n  3) 23-17 13 15 \u2014 Wood Windows: muntin-like glazing could be mistaken for a window assembly in some views.\n  4) 23-17 11 00 \u2014 Doors: generic if door subtype is uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 11 15: 0.60; 23-17 11 21: 0.20; 23-17 13 15: 0.12; 23-17 11 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 64.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "image_1661529696132_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661529696132_2_right.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15",
+          "name": "Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "interior 4-panel wood door (close-up)",
+        "status": "minor_wear",
+        "status_confidence": 70,
+        "status_description": "Painted panel door with cosmetic scuffs and surface dirt; panels and frame intact with hinge cutouts visible."
+      },
+      "materials": [
+        {
+          "name": "painted wood (panel door)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "metal hinges (butt hinges, painted over)",
+          "materials_recognition_value": 60
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 50,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "image_03.jpg"
+        ],
+        "notes": "Panels and edges appear straight; only surface cleaning and paint touch-up anticipated."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 painted panel door face with hinge locations and scuffs; hardware present but painted over.\nStep 2: Candidates \u2014\n  1) 23-17 11 15 \u2014 Wood Doors: classic paneled wood construction visible.\n  2) 23-17 11 21 \u2014 Glazed Doors: small glazed variation possible if top panels are glazed (lower confidence here).\n  3) 23-17 13 15 \u2014 Wood Windows: panel contours could be mistaken for window framing in some angles.\n  4) 23-17 11 00 \u2014 Doors: generic fallback.\nStep 3: Ranked with probabilities \u2014 23-17 11 15: 0.60; 23-17 11 21: 0.20; 23-17 13 15: 0.12; 23-17 11 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 64.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "image_1661530077113_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530077113_2_right.jpeg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15",
+          "name": "Wood Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.65
+          },
+          {
+            "code": "23-17 13 15 11",
+            "name": "Wood Fixed Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "double-hung / sliding wood sash with muntins (appears operable)",
+        "status": "intact",
+        "status_confidence": 70,
+        "status_description": "Painted wood frame with divided lites; glass intact and frame appears square in the visible area."
+      },
+      "materials": [
+        {
+          "name": "painted wood sash and frame",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "single-pane glass (monolithic)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "glazing putty/painted beads",
+          "materials_recognition_value": 50
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 60,
+        "materials_salvage_value_confidence": 65
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_04.jpg",
+          "image_05.jpg"
+        ],
+        "notes": "Window glass and muntins intact; paint is sound though some localized chip spots are present on the frame."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 painted wood sash with muntins and clear glass; frame and glazing beads visible.\nStep 2: Candidates \u2014\n  1) 23-17 13 15 \u2014 Wood Windows: wood sash and painted frame visible.\n  2) 23-17 13 15 11 \u2014 Wood Fixed Windows: could be fixed if no sill/track seen (lower confidence).\n  3) 23-17 13 13 \u2014 Metal Windows: metal possibility if muntins are metal but wood is more likely.\n  4) 23-17 13 00 \u2014 Windows: generic fallback.\nStep 3: Ranked with probabilities \u2014 23-17 13 15: 0.65; 23-17 13 15 11: 0.15; 23-17 13 13: 0.12; 23-17 13 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 78.2,
+        "recommendation": "C",
+        "capped_by_gates": true
+      }
+    },
+    {
+      "image_id": "image_1661530224307_1_left.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530224307_1_left.jpeg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15",
+          "name": "Wood Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.65
+          },
+          {
+            "code": "23-17 13 15 11",
+            "name": "Wood Fixed Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "double-hung wood window with muntins",
+        "status": "intact",
+        "status_confidence": 75,
+        "status_description": "Divided-lite window with visible sash and intact glass; frame appears square and glazing beads continuous."
+      },
+      "materials": [
+        {
+          "name": "painted wood frame and sash",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "single-pane glass with muntins",
+          "materials_recognition_value": 75
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 65,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 2,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image_05.jpg"
+        ],
+        "notes": "Window looks complete and in good visual condition; likely serviceable after cleaning."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 painted wood sash with muntins and clear glass; frame visible along sill.\nStep 2: Candidates \u2014\n  1) 23-17 13 15 \u2014 Wood Windows: wood sash and muntins indicate wood window.\n  2) 23-17 13 15 11 \u2014 Wood Fixed Windows: may be fixed if sash doesn't operate (uncertain).\n  3) 23-17 13 13 \u2014 Metal Windows: less likely but included if muntins are metal.\n  4) 23-17 13 00 \u2014 Windows: general fallback.\nStep 3: Ranked with probabilities \u2014 23-17 13 15: 0.65; 23-17 13 15 11: 0.15; 23-17 13 13: 0.12; 23-17 13 00: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 80.6,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "image_1661530429517_2_right.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/image_1661530429517_2_right.jpeg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 23",
+          "name": "Roof Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 23",
+            "name": "Roof Windows",
+            "probability": 0.65
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.1
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.07
+          }
+        ]
+      },
+      "opening": {
+        "type": "roof skylight / fixed roof window (metal frame, likely operable vent unknown)",
+        "status": "intact",
+        "status_confidence": 80,
+        "status_description": "Interior view of a ceiling-mounted rectangular skylight with intact glass and continuous frame and trim; no visible cracks, heavy corrosion, or broken glazing."
+      },
+      "materials": [
+        {
+          "name": "aluminum / metal frame (white powder coat)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "insulating glass unit (IGU) / double-pane glazing (likely)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "interior trim (painted wood or MDF)",
+          "materials_recognition_value": 40
+        },
+        {
+          "name": "silicone/gasket glazing seals",
+          "materials_recognition_value": 30
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 40
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image1_skylight.jpg"
+        ],
+        "notes": "Glass and frame appear intact with continuous trim; minor dirt visible on glazing but no broken elements so only cleaning/seal check likely."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 ceiling-mounted rectangular skylight with white metal-looking frame, continuous trim, and intact clear glazing; no shattered panes visible.\nStep 2: Candidates \u2014\n  1) 23-17 13 23 \u2014 Roof Windows: skylight-mounted opening in roof plane and typical interior trim indicates a roof window.\n  2) 23-17 13 13 \u2014 Metal Windows: white narrow-frame profile suggests metal/aluminum framing possibility.\n  3) 23-17 13 13 11 \u2014 Metal Fixed Windows: glazing appears a fixed IGU sightline, making a fixed metal unit possible.\n  4) 23-17 13 00 \u2014 Windows: fallback generic windows category if specifics are unclear.\nStep 3: Ranked with probabilities \u2014 23-17 13 23: 0.65; 23-17 13 13: 0.18; 23-17 13 13 11: 0.10; 23-17 13 00: 0.07",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "istockphoto-486672993-612x612.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/istockphoto-486672993-612x612.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15",
+          "name": "Wood Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.55
+          },
+          {
+            "code": "23-17 13 15 17",
+            "name": "Wood Double Hung Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "divided-lite wood sash window (multi-pane, likely double-hung or fixed historic style)",
+        "status": "moderate_damage",
+        "status_confidence": 75,
+        "status_description": "Painted wood multi-pane sash with visible paint chipping and some misalignment in lower rail areas; glass panes appear present but finish and putty/muntins show wear and minor gaps."
+      },
+      "materials": [
+        {
+          "name": "painted wood sash and frame (divided lite muntins)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "monolithic glass panes (single glazed likely)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "paint (white, flaking in places)",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 50,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 2,
+        "evidence_photos": [
+          "image2_divided_lite.jpg"
+        ],
+        "notes": "All panes present but paint is peeling and some putty/muntin gaps visible; moderate repainting and reglazing of small areas likely required."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 65,
+      "explanation": "Step 1: Visible cues \u2014 large painted multi-pane window with narrow wooden muntins and sash; paint peeling and some uneven sash alignment at lower rail.\nStep 2: Candidates \u2014\n  1) 23-17 13 15 \u2014 Wood Windows: visible wood muntins and painted sash indicate traditional wood construction.\n  2) 23-17 13 15 17 \u2014 Wood Double Hung Windows: multi-pane sash arrangement is commonly double-hung in this style (possible operable sashes).\n  3) 23-17 13 13 \u2014 Metal Windows: thin muntin lines could be mistaken for metal historic replacement (lower probability).\n  4) 23-17 13 00 \u2014 Windows: generic fallback if material/type uncertain.\nStep 3: Ranked with probabilities \u2014 23-17 13 15: 0.55; 23-17 13 15 17: 0.20; 23-17 13 13: 0.15; 23-17 13 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 58.9,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "photo-1509573563917-a778dc0a5477.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/photo-1509573563917-a778dc0a5477.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15 17",
+          "name": "Wood Double Hung Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15 17",
+            "name": "Wood Double Hung Windows",
+            "probability": 0.55
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 21",
+            "name": "Projecting Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "wood sash window, traditional divided-lite (lower sash removed/open)",
+        "status": "severe_damage",
+        "status_confidence": 85,
+        "status_description": "Wood-framed sash with heavy paint delamination and the lower sash/opening missing or removed; significant surface deterioration and likely localized rot\u2014not immediately reuse-ready."
+      },
+      "materials": [
+        {
+          "name": "solid wood frame and sash (painted red, heavy flaking)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "monolithic glass panes (some present in upper sash)",
+          "materials_recognition_value": 75
+        },
+        {
+          "name": "old paint (heavily flaking, likely multiple coats)",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "scrap",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 1,
+        "S2_completeness": 2,
+        "S3_refurb_effort": 1,
+        "S4_surface_contamination": 1,
+        "evidence_photos": [
+          "image3_red_cabin_window.jpg"
+        ],
+        "notes": "Heavy paint flake and at least one open/missing sash indicate substantial repair or replacement needed; likely rot/decay at exposed surfaces."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": true
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 small wood-framed divided-lite window with heavy red paint peeling and the lower opening/sash removed or open; upper panes present.\nStep 2: Candidates \u2014\n  1) 23-17 13 15 17 \u2014 Wood Double Hung Windows: configuration and historic sash proportions match a double-hung style, with lower sash likely removable.\n  2) 23-17 13 15 \u2014 Wood Windows: clear wood construction and muntin profiles indicate wood material.\n  3) 23-17 13 21 \u2014 Projecting Windows: lower opening could be a projecting/venting element in some installations (lower confidence).\n  4) 23-17 13 00 \u2014 Windows: fallback generic category if operability/type unclear.\nStep 3: Ranked with probabilities \u2014 23-17 13 15 17: 0.55; 23-17 13 15: 0.20; 23-17 13 21: 0.15; 23-17 13 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 24.2,
+        "recommendation": "E",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "steel-fire-doors.jpeg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/steel-fire-doors.jpeg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 13 11",
+          "name": "Hollow Metal Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 13 11",
+            "name": "Hollow Metal Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 13",
+            "name": "Metal Doors",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 11 31",
+            "name": "Fire Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 21",
+            "name": "Glazed Doors",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "single leaf hollow-metal door with small vision lite and surface-mounted closer",
+        "status": "minor_wear",
+        "status_confidence": 85,
+        "status_description": "Powder-coated metal door with three butt hinges, surface-mounted closer, pull handle and cylinder lock; appears straight with small finish scuffs and edge plaster damage in surrounding wall but door leaf intact."
+      },
+      "materials": [
+        {
+          "name": "hollow metal (steel) door leaf, painted/powder-coated",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "steel frame and butt hinges",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "small vision glass (likely tempered)",
+          "materials_recognition_value": 50
+        },
+        {
+          "name": "surface-mounted closer and stainless pull handle",
+          "materials_recognition_value": 75
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image4_metal_door.jpg"
+        ],
+        "notes": "Door hardware (closer, hinges, handle, lock) present and leaf is straight; only minor touch-up and surrounding patching needed."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 single painted metal leaf with three butt hinges, surface-mounted closer, pull handle, cylinder lock and small vision lite; steel finish looks intact.\nStep 2: Candidates \u2014\n  1) 23-17 11 13 11 \u2014 Hollow Metal Doors: typical hollow-metal details (closer, butt hinges, painted finish) match this code.\n  2) 23-17 11 13 \u2014 Metal Doors: general metal door category also fits if construction details are lighter-weight.\n  3) 23-17 11 31 \u2014 Fire Doors: presence of closer and small vision lite could indicate a fire-rated door (possible but not confirmed).\n  4) 23-17 11 21 \u2014 Glazed Doors: small vision lite makes glazed-door classification possible but it's not all-glass.\nStep 3: Ranked with probabilities \u2014 23-17 11 13 11: 0.60; 23-17 11 13: 0.20; 23-17 11 31: 0.12; 23-17 11 21: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 84.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "stone-wall-1932117_640.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/stone-wall-1932117_640.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 17",
+          "name": "Plastic Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 17",
+            "name": "Plastic Windows",
+            "probability": 0.55
+          },
+          {
+            "code": "23-17 13 13 23",
+            "name": "Metal Casement Windows",
+            "probability": 0.2
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.15
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "narrow projecting/casement window (outward-opening), uPVC or aluminum-clad sash",
+        "status": "minor_wear",
+        "status_confidence": 80,
+        "status_description": "Narrow exterior casement with visible hinge and operator hardware; frame and glazing appear intact with only minor exterior weathering."
+      },
+      "materials": [
+        {
+          "name": "uPVC / plastic frame (white)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "insulated glazing unit (IGU) double-pane",
+          "materials_recognition_value": 65
+        },
+        {
+          "name": "metal hinge and multipoint locking hardware",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "rubber glazing gasket/seal",
+          "materials_recognition_value": 45
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 5,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "image5_narrow_casement.jpg"
+        ],
+        "notes": "Hinges and seals present and glazing intact; uPVC frames have modest reuse value but require careful removal and seal inspection."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 60,
+      "explanation": "Step 1: Visible cues \u2014 narrow brick-mounted outward-opening casement with white profile, visible butt hinges and open vent sash; glazing intact.\nStep 2: Candidates \u2014\n  1) 23-17 13 17 \u2014 Plastic Windows: white profile and rounded section suggest uPVC construction common in modern casements.\n  2) 23-17 13 13 23 \u2014 Metal Casement Windows: hardware/hinge layout resembles casement details used on metal frames (possible replacement material).\n  3) 23-17 13 13 \u2014 Metal Windows: narrower profile could be aluminum-clad or metal as an alternative.\n  4) 23-17 13 00 \u2014 Windows: generic fallback if material or operability cannot be confirmed.\nStep 3: Ranked with probabilities \u2014 23-17 13 17: 0.55; 23-17 13 13 23: 0.20; 23-17 13 13: 0.15; 23-17 13 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 82.4,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "window-3689218_1280.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-3689218_1280.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 15",
+          "name": "Wood Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.65
+          },
+          {
+            "code": "23-17 13 13",
+            "name": "Metal Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.11
+          },
+          {
+            "code": "23-17 13 15 11",
+            "name": "Wood Fixed Windows",
+            "probability": 0.12
+          }
+        ]
+      },
+      "opening": {
+        "type": "double casement / small multi-lite wood window with exterior wood shutters",
+        "status": "minor_wear",
+        "status_confidence": 80,
+        "status_description": "Glass panes intact; wood frame and muntins show peeling paint and surface weathering on exterior; shutters weathered but complete."
+      },
+      "materials": [
+        {
+          "name": "wood sash and frame (likely softwood)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "single-pane monolithic glass (individual lites)",
+          "materials_recognition_value": 70
+        },
+        {
+          "name": "exterior wooden shutters (weathered)",
+          "materials_recognition_value": 95
+        },
+        {
+          "name": "iron/steel strap hinges and simple fasteners (shutter hardware)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "paint (white on frame; flaking)",
+          "materials_recognition_value": 75
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 40,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "rustic_window.jpg"
+        ],
+        "notes": "Glass and sash intact but paint is flaking and wood is weathered; shutters and hardware are present so removal and repainting would likely return to reuse condition."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": true,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 small double-casement style window with wood frame and muntins, painted white with peeling paint; exterior wooden shutters with heart cutouts and strap hinges. \nStep 2: Candidates \u2014\n  1) 23-17 13 15 \u2014 Wood Windows: frame and sash visibly timber and painted, typical of wood-window construction.\n  2) 23-17 13 13 \u2014 Metal Windows: included as alternate because multi-lite divisions could be metal in some assemblies (lower confidence). \n  3) 23-17 13 00 \u2014 Windows: generic fallback if material can't be confirmed. \n  4) 23-17 13 15 11 \u2014 Wood Fixed Windows: considered in case sashes are fixed (but hinges/shutters suggest operable). \nStep 3: Ranked with probabilities \u2014 23-17 13 15: 0.65; 23-17 13 13: 0.12; 23-17 13 00: 0.11; 23-17 13 15 11: 0.12",
+      "vision_salvage_result": {
+        "S_total_0to100": 64.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "window-4768819_960_720.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-4768819_960_720.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 13 11",
+          "name": "Metal Fixed Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 13 11",
+            "name": "Metal Fixed Windows",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 13 13 23",
+            "name": "Metal Casement Windows",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.14
+          },
+          {
+            "code": "23-17 13 13 13",
+            "name": "Metal Horizontal Sliding Windows",
+            "probability": 0.08
+          }
+        ]
+      },
+      "opening": {
+        "type": "large multi-panel aluminum-framed window (mix of fixed and narrow operable side panels)",
+        "status": "intact",
+        "status_confidence": 85,
+        "status_description": "Aluminum frames and large glass lites appear square and undamaged; glazing intact with no visible cracks or fogging; seals and trim appear continuous."
+      },
+      "materials": [
+        {
+          "name": "powder-coated aluminum frame",
+          "materials_recognition_value": 95
+        },
+        {
+          "name": "insulated glazing unit (IGU) likely double-pane",
+          "materials_recognition_value": 80
+        },
+        {
+          "name": "rubber glazing gaskets / EPDM seals",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "interior curtain / fabric (non-structural)",
+          "materials_recognition_value": 50
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 30,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "modern_multi_panel_window.jpg"
+        ],
+        "notes": "Frames and glass look intact and square; some seal/gasket aging is possible but overall appears in good visual condition making removal and reuse feasible with moderate effort."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 75,
+      "explanation": "Step 1: Visible cues \u2014 tall, multi-panel dark-framed windows with slim vertical muntins and large glazed lites, reflective IGUs and factory powder-coat finish. \nStep 2: Candidates \u2014\n  1) 23-17 13 13 11 \u2014 Metal Fixed Windows: wide aluminum frames and large fixed lites are typical of metal fixed assemblies. \n  2) 23-17 13 13 23 \u2014 Metal Casement Windows: narrow side panels look like possible operable casements (lower confidence). \n  3) 23-17 13 00 \u2014 Windows: generic fallback if detail about operability or material uncertain. \n  4) 23-17 13 13 13 \u2014 Metal Horizontal Sliding Windows: included as another metal operable type though horizontal sliders are not visually dominant. \nStep 3: Ranked with probabilities \u2014 23-17 13 13 11: 0.60; 23-17 13 13 23: 0.18; 23-17 13 00: 0.14; 23-17 13 13 13: 0.08",
+      "vision_salvage_result": {
+        "S_total_0to100": 78.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "window-7924525_640.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/window-7924525_640.jpg",
+      "opening_kind": "window",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 13 17",
+          "name": "Plastic Windows"
+        },
+        "candidates": [
+          {
+            "code": "23-17 13 17",
+            "name": "Plastic Windows",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 13 15",
+            "name": "Wood Windows",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 13 00",
+            "name": "Windows",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 13 13 23",
+            "name": "Metal Casement Windows",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "small masonry-mounted casement (likely vinyl) window",
+        "status": "intact",
+        "status_confidence": 70,
+        "status_description": "Small casement appears operable and glass intact; frame is in-place within brick opening with visible hinges and no obvious cracks or missing beads."
+      },
+      "materials": [
+        {
+          "name": "vinyl (PVC) frame",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "insulating glass (likely IGU)",
+          "materials_recognition_value": 60
+        },
+        {
+          "name": "masonry sill and surrounding brick",
+          "materials_recognition_value": 90
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 50
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "brick_small_window.jpg"
+        ],
+        "notes": "Small prefabricated window appears intact and complete; vinyl frames and IGUs are commonly reusable but limited by size and installation into masonry opening."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 65,
+      "explanation": "Step 1: Visible cues \u2014 small white framed window set in a brick wall, appears to open on hinges (casement) and shows modern sealed glazing. \nStep 2: Candidates \u2014\n  1) 23-17 13 17 \u2014 Plastic Windows: white profile and joint details match vinyl/plastic window assemblies. \n  2) 23-17 13 15 \u2014 Wood Windows: considered because some small windows use painted wood (lower confidence due to bright white finish). \n  3) 23-17 13 00 \u2014 Windows: generic fallback if frame material uncertain. \n  4) 23-17 13 13 23 \u2014 Metal Casement Windows: included as alternate operable type though frame appears non-metal. \nStep 3: Ranked with probabilities \u2014 23-17 13 17: 0.60; 23-17 13 15: 0.12; 23-17 13 00: 0.18; 23-17 13 13 23: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 78.2,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "wood-louvre-door.jpg",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/wood-louvre-door.jpg",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15",
+          "name": "Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.6
+          },
+          {
+            "code": "23-17 11 15 13",
+            "name": "Flush Wood Doors",
+            "probability": 0.18
+          },
+          {
+            "code": "23-17 11 19",
+            "name": "Composite Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.1
+          }
+        ]
+      },
+      "opening": {
+        "type": "interior wood louvered/vented door (stained veneer over core)",
+        "status": "intact",
+        "status_confidence": 80,
+        "status_description": "Door leaf and frame appear square and complete; louvered panel and veneer finish in good condition and hardware (lever) is present and seated."
+      },
+      "materials": [
+        {
+          "name": "wood veneer over core (likely hollow-core with louver panel)",
+          "materials_recognition_value": 85
+        },
+        {
+          "name": "metal lever hardware (stainless/painted)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "stain/clear coat finish",
+          "materials_recognition_value": 80
+        }
+      ],
+      "salvage": {
+        "basis": "reuse",
+        "materials_salvage_value": 50,
+        "materials_salvage_value_confidence": 60
+      },
+      "vision_salvage": {
+        "S1_condition": 4,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 4,
+        "S4_surface_contamination": 4,
+        "evidence_photos": [
+          "dark_louvered_door.jpg"
+        ],
+        "notes": "Door face and louvers look intact with minimal damage; commercial lever present and finish is in good condition making this a good candidate for direct reuse."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 stained wood door with central horizontal louvered panel, factory stain/clear finish and a mounted metal lever. \nStep 2: Candidates \u2014\n  1) 23-17 11 15 \u2014 Wood Doors: appearance and finish are consistent with wood or wood-veneer door construction. \n  2) 23-17 11 15 13 \u2014 Flush Wood Doors: included since many veneer doors are flush construction (lower confidence because of louver detail). \n  3) 23-17 11 19 \u2014 Composite Doors: considered because some louvered doors are composite cores with veneer faces. \n  4) 23-17 11 00 \u2014 Doors: generic fallback if internal core not verifiable. \nStep 3: Ranked with probabilities \u2014 23-17 11 15: 0.60; 23-17 11 15 13: 0.18; 23-17 11 19: 0.12; 23-17 11 00: 0.10",
+      "vision_salvage_result": {
+        "S_total_0to100": 80.0,
+        "recommendation": "B",
+        "capped_by_gates": false
+      }
+    },
+    {
+      "image_id": "20240827_211643001_iOS.png",
+      "image_url": "https://zhengluresearch.blob.core.windows.net/trainingdatasets/20240827_211643001_iOS.png",
+      "opening_kind": "door",
+      "omniclass": {
+        "primary": {
+          "code": "23-17 11 15 13",
+          "name": "Flush Wood Doors"
+        },
+        "candidates": [
+          {
+            "code": "23-17 11 15 13",
+            "name": "Flush Wood Doors",
+            "probability": 0.7
+          },
+          {
+            "code": "23-17 11 19",
+            "name": "Composite Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 15",
+            "name": "Wood Doors",
+            "probability": 0.12
+          },
+          {
+            "code": "23-17 11 00",
+            "name": "Doors",
+            "probability": 0.06
+          }
+        ]
+      },
+      "opening": {
+        "type": "interior double flush doors with plywood veneer (commercial lever)",
+        "status": "moderate_damage",
+        "status_confidence": 85,
+        "status_description": "Plywood faces show multiple scratches and surface gouges; edges and seam between leaves show minor separation and scuffing though hardware is present."
+      },
+      "materials": [
+        {
+          "name": "plywood veneer faces over core (likely hollow or composite core)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "commercial lever lockset (stainless/painted steel)",
+          "materials_recognition_value": 90
+        },
+        {
+          "name": "painted wooden frame / trim",
+          "materials_recognition_value": 75
+        }
+      ],
+      "salvage": {
+        "basis": "mixed",
+        "materials_salvage_value": 20,
+        "materials_salvage_value_confidence": 70
+      },
+      "vision_salvage": {
+        "S1_condition": 3,
+        "S2_completeness": 4,
+        "S3_refurb_effort": 3,
+        "S4_surface_contamination": 3,
+        "evidence_photos": [
+          "plywood_double_door.jpg"
+        ],
+        "notes": "Door faces have visible scratches and scuffs; hardware is present so doors could be reused after surface repair or veneering but are not merchantable as-is."
+      },
+      "vision_gates": {
+        "suspected_regulated_hazard": false,
+        "safety_critical_issue_present": false
+      },
+      "grouping_confidence_level": 70,
+      "explanation": "Step 1: Visible cues \u2014 pair of plywood-faced flush doors with commercial lever, visible scuffs and surface gouges on veneer. \nStep 2: Candidates \u2014\n  1) 23-17 11 15 13 \u2014 Flush Wood Doors: plywood-faced flush construction is visually consistent with this classification. \n  2) 23-17 11 19 \u2014 Composite Doors: possible if core is composite rather than traditional hollow core. \n  3) 23-17 11 15 \u2014 Wood Doors: broader wood doors category as fallback. \n  4) 23-17 11 00 \u2014 Doors: generic fallback if construction details are unclear. \nStep 3: Ranked with probabilities \u2014 23-17 11 15 13: 0.70; 23-17 11 19: 0.12; 23-17 11 15: 0.12; 23-17 11 00: 0.06",
+      "vision_salvage_result": {
+        "S_total_0to100": 64.2,
+        "recommendation": "C",
+        "capped_by_gates": false
+      }
+    }
+  ]
+}
